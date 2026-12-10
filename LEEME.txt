@@ -1,0 +1,27 @@
+GCI - Prototipo de la nueva pagina web (HTML)
+
+Abre index.html en el navegador. Todas las paginas estan ligadas entre si.
+
+Paginas (espanol / ingles):
+- index.html / index-en.html ............ Inicio
+- Nosotros.html / Nosotros-en.html
+- Servicios.html / Servicios-en.html
+- Tecnologia.html / Tecnologia-en.html .. Reservaciones (plataforma)
+- Reservar.html / Reservar-en.html ...... Hoteles AHR Expo Mexico 2027
+- Rotaria.html / Rotaria-en.html ........ Hoteles Conferencia Rotaria Distrito 4130
+- Legal.html / Legal-en.html ............ Aviso de privacidad, terminos y FAQ
+- img/ .................................. Fotos y logos
+
+Notas:
+- Es un prototipo visual: HTML y CSS (estilos en linea y en el <style> de cada pagina).
+- Las tipografias (Poppins, Lato, Montserrat, Oswald) se cargan de Google Fonts; se necesita internet para verlas.
+- Los formularios NO envian nada todavia. Al dar clic en enviar solo muestran la pantalla de "solicitud recibida".
+  Lo acordado para la version real:
+  * Las solicitudes de reserva llegan por correo a reservaciones@gci-mexico.com, con copia a una segunda persona.
+  * El huesped recibe un correo automatico con el resumen de su solicitud.
+  * No se piden datos de tarjeta en el formulario.
+  * Captcha o proteccion contra spam.
+  * Las cotizaciones de organizadores y los mensajes de contacto llegan con otro asunto.
+- Las pestanas, el menu movil, el filtro de ciudades de hoteles y las pantallas de "enviado"
+  funcionan con un script pequeno al final de cada pagina (las variantes estan en etiquetas <template>).
+- Precios, fechas y distancias son aproximados y se deben confirmar antes de publicar.
