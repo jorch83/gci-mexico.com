@@ -29,6 +29,8 @@ jobs:
             **/.git*
             **/.git*/**
             .github/**
+            tools/**
+            index-cynthia.html
             README.md
             LEEME.txt
             .htaccess

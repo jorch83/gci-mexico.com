@@ -1,0 +1,257 @@
+{% extends 'layout_sub.html' %}
+{% block contenido %}
+<section class="res-bg text-white">
+  <div class="max-w-[1240px] my-0 mx-auto py-24 px-6 flex flex-col gap-5 max-[760px]:py-14! max-[760px]:px-5!">
+    <p class="eyebrow m-0 text-white"><span class="h-[3px] w-7 bg-white"></span>{{ t.res_reserva_hospedaje_evento_oficial }}</p>
+    <h1 class="m-0 max-w-[820px] font-display text-4xl leading-[1.08] font-bold tracking-[-1px] lg:text-[54px]">{{ t.res_hotel_ahr_expo_mexico }}</h1>
+    <p class="m-0 max-w-[640px] text-lg leading-relaxed text-canvas">{{ t.res_gci_sede_oficial_reservaciones }}</p>
+    <div class="flex flex-wrap gap-3 text-sm font-bold"><span class="bg-white/15 border border-white/35 py-2.5 px-4 rounded-full">{{ t.res_21_23_septiembre_2027 }}</span><span class="bg-white/15 border border-white/35 py-2.5 px-4 rounded-full">{{ t.res_centro_banamex_cdmx }}</span><span class="bg-white/15 border border-white/35 py-2.5 px-4 rounded-full">{{ t.res_tarifas_preferenciales }}</span></div>
+    <div class="flex flex-wrap gap-3.5 pt-2"><a class="btn" href="#hoteles">{{ t.res_ver_hoteles }}</a><a class="btn-outline border-white text-white hover:bg-white/10" href="#reservar">{{ t.res_solicitar_reserva }}</a></div>
+    <div class="mt-7 flex flex-col gap-3">
+      <p class="m-0 text-[13px] font-semibold text-white font-display">{{ t.res_hospedaje_3_pasos }}</p>
+      <div class="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-3.5">
+        <div class="flex gap-3.5 items-start bg-gci-night/60 border border-white/28 backdrop-blur-[8px] rounded-2xl py-4.5 px-5">
+          <span class="shrink-0 w-10 h-10 rounded-full bg-white text-gci-950 font-display text-xl font-bold flex items-center justify-center">1</span>
+          <div class="flex flex-col gap-1"><span class="text-[15px] font-semibold font-display">{{ t.res_elige_hotel }}</span><span class="text-sm leading-[1.45] text-white/90">{{ t.res_compara_ubicacion_servicios_tarifa }}</span></div>
+        </div>
+        <div class="flex gap-3.5 items-start bg-gci-night/60 border border-white/28 backdrop-blur-[8px] rounded-2xl py-4.5 px-5">
+          <span class="shrink-0 w-10 h-10 rounded-full bg-white text-gci-950 font-display text-xl font-bold flex items-center justify-center">2</span>
+          <div class="flex flex-col gap-1"><span class="text-[15px] font-semibold font-display">{{ t.res_reserva }}</span><span class="text-sm leading-[1.45] text-white/90">{{ t.res_linea_telefono_nuestro_equipo }}</span></div>
+        </div>
+        <div class="flex gap-3.5 items-start bg-gci-night/60 border border-white/28 backdrop-blur-[8px] rounded-2xl py-4.5 px-5">
+          <span class="shrink-0 w-10 h-10 rounded-full bg-white text-gci-950 font-display text-xl font-bold flex items-center justify-center">3</span>
+          <div class="flex flex-col gap-1"><span class="text-[15px] font-semibold font-display">{{ t.res_recibe_confirmacion }}</span><span class="text-sm leading-[1.45] text-white/90">{{ t.res_correo_menos_24_horas }}</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="max-w-[1240px] my-0 mx-auto py-22 px-6 flex flex-col gap-10 max-[760px]:py-14! max-[760px]:px-5!" id="hoteles">
+  <div class="flex flex-wrap items-end justify-between gap-4">
+    <div class="flex flex-col gap-3">
+      <p class="eyebrow m-0"><span class="h-[3px] w-7 bg-gci-500"></span>{{ t.res_hoteles_oficiales }}</p>
+      <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.res_elige_donde_hospedarte }}</h2>
+    </div>
+    <p class="m-0 text-[15px] max-w-[420px] leading-[1.6]">{{ t.res_11_hoteles_convenio_gci }}</p>
+  </div>
+  <div class="flex gap-3.5 items-start bg-gci-50 border border-line rounded-[10px] py-4.5 px-5 text-ink-soft"><svg class="shrink-0 mt-0.5" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#114735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+    <p class="m-0 text-sm leading-[1.6]"><strong>{{ t.res_aviso_sobre_tarifas }}</strong> {{ t.res_precios_mostrados_son_referencia }}</p>
+  </div>
+  <div class="grid grid-cols-[repeat(auto-fit,minmax(min(320px,100%),1fr))] gap-6 items-start">
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block object-[center_25%]" src="img/6b7564c633ad3e54c2bb5ffd2984e401.jpg" alt="Fiesta Americana México Toreo"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">{{ t.res_zona_toreo }}</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Fiesta Americana México Toreo</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.res_zona_toreo_aprox_2 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_conectado_centro_comercial }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_alberca_techada }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.res_tarifa_preferencial }}</div>
+            <div class="font-display text-[22px] font-bold text-gci-950">{{ t.res_confirmar }}</div>
+          </div><a class="btn" href="#reservar">{{ t.res_reservar }}</a></div>
+      </div>
+    </div>
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block object-[60%_30%]" src="img/5c47d390cda0145e88bfb301cfaf70de.jpg" alt="Courtyard México Toreo"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">{{ t.res_zona_toreo }}</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Courtyard México Toreo</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.res_zona_toreo_aprox_2_2 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_estandar }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.res_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.res_desde }} </span>{{ t.res_2_100 }}<span class="text-[15px]">{{ t.res_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.res_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.res_reservar }}</a></div>
+      </div>
+    </div>
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block object-[center_30%]" src="img/b0b0b4da7fd4c2059b537c8ccf8fc135.png" alt="Novotel México Toreo"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">{{ t.res_zona_toreo }}</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Novotel México Toreo</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.res_zona_toreo_aprox_3 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_superior_desayuno }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.res_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.res_desde }} </span>{{ t.res_2_000 }}<span class="text-[15px]">{{ t.res_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.res_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.res_reservar }}</a></div>
+      </div>
+    </div>
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block object-[65%_30%]" src="img/ec76df4489a148f32b249447f2b03d54.png" alt="Holiday Inn Express Toreo"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">{{ t.res_zona_toreo }}</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Holiday Inn Express Toreo</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.res_zona_toreo_aprox_3 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_estandar_desayuno }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.res_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.res_desde }} </span>{{ t.res_1_900 }}<span class="text-[15px]">{{ t.res_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.res_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.res_reservar }}</a></div>
+      </div>
+    </div>
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block object-[65%_40%]" src="img/a4ee610d80264e2149fee3503c0a0eee.png" alt="Fiesta Inn Naucalpan"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">Naucalpan</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Fiesta Inn Naucalpan</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.res_zona_naucalpan_aprox_5 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_estandar }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.res_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.res_desde }} </span>{{ t.res_1_500 }}<span class="text-[15px]">{{ t.res_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.res_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.res_reservar }}</a></div>
+      </div>
+    </div>
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block object-[center_15%]" src="img/79df6e43dd91cea6aa412c090e9d14f2.jpg" alt="Presidente InterContinental Polanco"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">Polanco</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Presidente InterContinental Polanco</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.res_zona_polanco_aprox_4 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_4_categorias }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.res_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.res_desde }} </span>{{ t.res_4_900 }}<span class="text-[15px]">{{ t.res_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.res_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.res_reservar }}</a></div>
+      </div>
+    </div>
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block object-[center_20%]" src="img/75c56867d96fe07901a984767bef4aa1.jpg" alt="Hyatt Regency México"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">Polanco</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Hyatt Regency México</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.res_zona_polanco_aprox_4 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_estandar }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.res_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.res_desde }} </span>{{ t.res_6_200 }}<span class="text-[15px]">{{ t.res_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.res_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.res_reservar }}</a></div>
+      </div>
+    </div>
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block object-[center_40%]" src="img/186a27966071efcfcec0dc070e6597d8.jpg" alt="Alteza Polanco"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">Polanco</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Alteza Polanco</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.res_zona_polanco_aprox_1 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">Deluxe</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.res_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.res_desde }} </span>{{ t.res_2_700 }}<span class="text-[15px]">{{ t.res_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.res_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.res_reservar }}</a></div>
+      </div>
+    </div>
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block object-[center_18%]" src="img/4a83a285f550529d03fc84e0c607c118.jpg" alt="Grand Fiesta Americana Chapultepec"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">Chapultepec</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Grand Fiesta Americana Chapultepec</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.res_zona_chapultepec_aprox_6 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_estandar }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.res_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.res_desde }} </span>{{ t.res_4_000 }}<span class="text-[15px]">{{ t.res_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.res_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.res_reservar }}</a></div>
+      </div>
+    </div>
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block object-[35%_40%]" src="img/ff133fe90d222ac5fb561ccf1ede2d51.jpg" alt="Fiesta Americana Reforma"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">Reforma</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Fiesta Americana Reforma</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.res_zona_reforma_aprox_9 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_estandar }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.res_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.res_desde }} </span>{{ t.res_2_000_2 }}<span class="text-[15px]">{{ t.res_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.res_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.res_reservar }}</a></div>
+      </div>
+    </div>
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block object-[45%_15%]" src="img/1679296928612a48ce3361a02fc9d4c1.jpg" alt="Fiesta Inn Insurgentes Viaducto"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">Insurgentes</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Fiesta Inn Insurgentes Viaducto</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.res_zona_insurgentes_viaducto_aprox }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.res_estandar }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.res_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.res_desde }} </span>{{ t.res_2_000_2 }}<span class="text-[15px]">{{ t.res_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.res_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.res_reservar }}</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="bg-subtle">
+  <div class="max-w-[1240px] my-0 mx-auto py-22 px-6 flex flex-col gap-10 max-[760px]:py-14! max-[760px]:px-5!">
+    <div class="flex flex-col gap-3">
+      <p class="eyebrow m-0"><span class="h-[3px] w-7 bg-gci-500"></span>{{ t.res_logistica_viaje }}</p>
+      <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.res_hospedaje_vuelos_transportacion }}</h2>
+    </div>
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-5">
+      <div class="bg-white border border-line rounded-2xl p-7 flex flex-col gap-3.5">
+        <span class="w-13 h-13 rounded-full bg-subtle flex items-center justify-center shrink-0"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#114735" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V4h11v17M15 9h5v12M2 21h20M7 8h2M11 8h1M7 12h2M11 12h1M7 16h2M11 16h1"/></svg></span>
+        <h3 class="m-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.res_hoteles_tarifa_especial }}</h3>
+        <p class="m-0 text-[15px] leading-[1.6] text-ink-soft">{{ t.res_hoteles_cercanos_centro_banamex }}</p><span class="self-start text-[13px] font-semibold py-1.5 px-3 rounded-full bg-gci-50 text-ink font-display">{{ t.res_disponible }}</span></div>
+      <div class="bg-white border border-line rounded-2xl p-7 flex flex-col gap-3.5">
+        <span class="w-13 h-13 rounded-full bg-subtle flex items-center justify-center shrink-0"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#114735" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16l20-8-4 12-5-4-3 4v-5l8-6-11 5z"/></svg></span>
+        <h3 class="m-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.res_aerolinea_oficial }}</h3>
+        <p class="m-0 text-[15px] leading-[1.6] text-ink-soft">{{ t.res_descuento_vuelos_ciudad_mexico }}</p><span class="self-start text-[13px] font-semibold py-1.5 px-2.5 rounded-full bg-subtle text-gci-950 font-display">{{ t.res_proximamente }}</span></div>
+      <div class="bg-white border border-line rounded-2xl p-7 flex flex-col gap-3.5">
+        <span class="w-13 h-13 rounded-full bg-subtle flex items-center justify-center shrink-0"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#114735" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="15" rx="2"/><path d="M4 11h16M8 21v-3M16 21v-3M8 15h.01M16 15h.01"/></svg></span>
+        <h3 class="m-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.res_transporte_hotel_recinto }}</h3>
+        <p class="m-0 text-[15px] leading-[1.6] text-ink-soft">{{ t.res_rutas_horarios_entre_hoteles }}</p><span class="self-start text-[13px] font-semibold py-1.5 px-2.5 rounded-full bg-subtle text-gci-950 font-display">{{ t.res_proximamente }}</span></div>
+      <div class="bg-white border border-line rounded-2xl p-7 flex flex-col gap-3.5">
+        <span class="w-13 h-13 rounded-full bg-subtle flex items-center justify-center shrink-0"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#114735" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <h3 class="m-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.res_garantia_servicio_gci }}</h3>
+        <p class="m-0 text-[15px] leading-[1.6] text-ink-soft">{{ t.res_si_hay_error_reservacion }}</p><span class="self-start text-[13px] font-semibold py-1.5 px-3 rounded-full bg-gci-50 text-ink font-display">{{ t.res_incluida }}</span></div>
+    </div>
+  </div>
+</section>
+<section class="bg-gci-50 text-ink" id="reservar">
+  <div class="max-w-[1240px] my-0 mx-auto py-18 px-6 flex flex-wrap items-start justify-between gap-y-8 gap-x-12 max-[760px]:py-14! max-[760px]:px-5!">
+    <div class="flex-[1_1_340px] flex flex-col gap-4">
+      <p class="eyebrow m-0"><span class="w-7 h-[3px] bg-gci-500"></span>{{ t.res_solicitud_reserva }}</p>
+      <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.res_solicita_reserva }}</h2>
+      <p class="m-0 text-base leading-[1.6] text-ink-soft">{{ t.res_llena_formulario_nuestro_equipo }}</p>
+      <p class="mt-2 mx-0 mb-0 text-sm font-bold text-ink">{{ t.res_prefieres_hablar_alguien }}</p>
+      <div class="flex flex-wrap gap-3"><a class="btn" href="tel:+528120106299">81-2010-6299</a><a class="btn-outline" href="https://wa.me/528120106299">Whatsapp</a></div>
+    </div>
+    <form class="flex-[1_1_560px] bg-white border border-line rounded-2xl p-8 shadow-card flex flex-col gap-3.5" x-data="{ enviado: false }"><template x-if="!enviado"><div class="flex flex-col gap-3.5">
+      <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.res_evento }}</span><input class="w-full font-sans text-[15px] border border-field rounded-[10px] py-3 px-3.5 bg-gci-50 font-bold text-ink" type="text" readonly="" value="{{ t.res_ahr_expo_mexico_2027 }}"></label>
+      <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">Hotel</span><select class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5"><option value="">{{ t.res_selecciona_hotel }}</option><option>Fiesta Americana México Toreo</option><option>Courtyard México Toreo</option><option>Novotel México Toreo</option><option>Holiday Inn Express Toreo</option><option>Fiesta Inn Naucalpan</option><option>Presidente InterContinental Polanco</option><option>Hyatt Regency México</option><option>Alteza Polanco</option><option>Grand Fiesta Americana Chapultepec</option><option>Fiesta Americana Reforma</option><option>Fiesta Inn Insurgentes Viaducto</option><option>{{ t.res_sin_preferencia_recomiendenme }}</option></select></label>
+      <div class="grid grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))] gap-3.5">
+        <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.res_llegada }}</span><input class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5" type="date"></label>
+        <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.res_salida }}</span><input class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5" type="date"></label>
+      </div>
+      <div class="grid grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))] gap-3.5">
+        <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.res_habitaciones }}</span><select class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5"><option>1</option><option>2</option><option>3</option><option>4</option><option>{{ t.res_5_mas }}</option></select></label>
+        <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.res_personas_habitacion }}</span><select class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+      </div>
+      <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.res_nombre_completo }}</span><input class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5" type="text"></label>
+      <div class="grid grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))] gap-3.5">
+        <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.res_correo }}</span><input class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5" type="email"></label>
+        <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.res_telefono }}</span><input class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5" type="tel"></label>
+      </div>
+      <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.res_comentarios_opcional }}</span><textarea class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5 resize-y" rows="3" placeholder="{{ t.res_tipo_cama_hora_llegada }}"></textarea></label><button @click="enviado = true" class="btn" type="button">{{ t.res_enviar_solicitud }}</button>
+      <p class="m-0 text-[13px] leading-[1.5] text-ink-soft">{{ t.res_esto_solicitud_todavia_no }}</p>
+    </div></template><template x-if="enviado"><div class="flex flex-col items-center text-center gap-3.5 py-7 px-2">
+      <span class="w-16 h-16 rounded-full bg-gci-50 flex items-center justify-center"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#329939" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span>
+      <h3 class="m-0 text-2xl font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.res_recibimos_solicitud }}</h3>
+      <p class="m-0 text-[15px] leading-[1.6] text-ink-soft max-w-[440px]">{{ t.res_te_enviamos_correo_resumen }}</p>
+      <p class="m-0 text-[13px] text-ink-muted">{{ t.res_si_no_ves_correo }}</p><button @click="enviado = false" class="cursor-pointer bg-transparent border-[2px] border-gci-950 text-ink py-3 px-5 rounded-[10px] text-sm font-semibold font-display" type="button">{{ t.res_enviar_otra_solicitud }}</button></div></template></form>
+  </div>
+</section>
+{% endblock %}

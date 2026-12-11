@@ -1,0 +1,200 @@
+{% extends 'layout_sub.html' %}
+{% block contenido %}
+<div class="font-sans text-ink-soft">
+<section class="tec-bg text-white">
+  <div class="max-w-[1240px] my-0 mx-auto py-24 px-6 flex flex-col gap-5 max-[760px]:py-14! max-[760px]:px-5!">
+    <p class="eyebrow m-0 text-white"><span class="h-[3px] w-7 bg-white"></span>{{ t.tec_reservaciones }}</p>
+    <h1 class="m-0 max-w-[860px] font-display text-4xl leading-[1.08] font-bold tracking-[-1px] lg:text-[54px]">{{ t.tec_reservaciones_rapidas_faciles_seguras }}</h1>
+    <p class="m-0 max-w-[640px] text-lg leading-relaxed text-canvas">{{ t.tec_nuestra_tecnologia_servicio_rapida }}</p>
+  </div>
+</section>
+<section class="max-w-[1240px] my-0 mx-auto pt-18 px-6 pb-14 flex flex-col gap-12 max-[760px]:py-14! max-[760px]:px-5!">
+  <p class="m-0 font-display text-lg leading-[1.6] text-ink font-medium max-w-[980px] lg:text-xl">{{ t.tec_largo_anos_base_nuestra }}</p>
+  <div class="grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-5">
+    <div class="rounded-2xl border border-line-soft bg-white p-5 shadow-step lg:p-6">
+      <div class="font-display text-4xl leading-none font-bold text-gci-950 lg:text-[44px]">24/7</div>
+      <div class="mt-2 text-sm text-ink-soft">{{ t.tec_reserva_linea }}</div>
+    </div>
+    <div class="rounded-2xl border border-line-soft bg-white p-5 shadow-step lg:p-6">
+      <div class="font-display text-4xl leading-none font-bold text-gci-950 lg:text-[44px]">{{ t.tec_lv }}</div>
+      <div class="mt-2 text-sm text-ink-soft">{{ t.tec_atencion_telefonica_9_18 }}</div>
+    </div>
+    <div class="rounded-2xl border border-line-soft bg-white p-5 shadow-step lg:p-6">
+      <div class="font-display text-4xl leading-none font-bold text-gci-950 lg:text-[44px]">24 h</div>
+      <div class="mt-2 text-sm text-ink-soft">{{ t.tec_confirmacion_correo }}</div>
+    </div>
+    <div class="rounded-2xl border border-line-soft bg-white p-5 shadow-step lg:p-6">
+      <div class="font-display text-4xl leading-none font-bold text-gci-950 lg:text-[44px]">7</div>
+      <div class="mt-2 text-sm text-ink-soft">{{ t.tec_reportes_clave_evento }}</div>
+    </div>
+  </div>
+</section>
+<section class="bg-subtle" id="t1">
+  <div class="max-w-[1240px] my-0 mx-auto py-22 px-6 flex flex-wrap items-center gap-y-12 gap-x-18 max-[760px]:py-14! max-[760px]:px-5!">
+    <div class="flex-[1_1_480px] flex flex-col gap-3.5">
+      <p class="m-0 font-display text-[40px] leading-none font-bold text-gci-500">01</p>
+      <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.tec_reserva_linea_2 }}</h2>
+      <p class="m-0 text-[17px] leading-[1.7] text-ink-soft-soft">{{ t.tec_habilitamos_plataforma_reservaciones_linea }}</p>
+      <p class="m-0 text-[17px] leading-[1.7] text-ink-soft-soft">{{ t.tec_asi_visitantes_reservan_desde }}</p>
+    </div>
+    <div class="flex-[1_1_420px] bg-white rounded-2xl border border-line overflow-hidden shadow-card">
+      <div class="flex items-center gap-1.5 py-3 px-3.5 bg-subtle border-b border-line"><span class="w-2.5 h-2.5 rounded-full bg-field"></span><span class="w-2.5 h-2.5 rounded-full bg-field"></span><span class="w-2.5 h-2.5 rounded-full bg-field"></span><span class="ml-2.5 flex-1 bg-white rounded-full border border-line text-xs text-ink-muted py-1 px-3">{{ t.tec_sitio_reservaciones_gci }}</span></div>
+      <div class="p-5 flex flex-col gap-2.5">
+        <p class="mt-0 mx-0 mb-1 text-[13px] font-semibold text-ink font-display">{{ t.tec_hoteles_oficiales_evento }}</p>
+        <div class="flex items-center justify-between gap-3 p-3.5 border border-line rounded-[10px]">
+          <div class="flex items-center gap-3"><span class="w-11 h-11 rounded-[10px] bg-gci-50 shrink-0"></span>
+            <div>
+              <div class="text-sm font-semibold text-ink font-display">{{ t.tec_hotel_sede }}</div>
+              <div class="text-xs text-ink-muted">{{ t.tec_junto_recinto_tarifa_preferencial }}</div>
+            </div>
+          </div><span class="btn btn-sm px-3.5 py-2 text-xs">{{ t.tec_reservar }}</span></div>
+        <div class="flex items-center justify-between gap-3 p-3.5 border border-line rounded-[10px]">
+          <div class="flex items-center gap-3"><span class="w-11 h-11 rounded-[10px] bg-gci-50 shrink-0"></span>
+            <div>
+              <div class="text-sm font-semibold text-ink font-display">{{ t.tec_hotel_opcion_2 }}</div>
+              <div class="text-xs text-ink-muted">{{ t.tec_5_min_recinto_desayuno }}</div>
+            </div>
+          </div><span class="btn btn-sm px-3.5 py-2 text-xs">{{ t.tec_reservar }}</span></div>
+        <div class="flex items-center justify-between gap-3 p-3.5 border border-line rounded-[10px]">
+          <div class="flex items-center gap-3"><span class="w-11 h-11 rounded-[10px] bg-gci-50 shrink-0"></span>
+            <div>
+              <div class="text-sm font-semibold text-ink font-display">{{ t.tec_hotel_opcion_3 }}</div>
+              <div class="text-xs text-ink-muted">{{ t.tec_zona_centro_transporte_evento }}</div>
+            </div>
+          </div><span class="btn btn-sm px-3.5 py-2 text-xs">{{ t.tec_reservar }}</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="bg-white" id="t2">
+  <div class="max-w-[1240px] my-0 mx-auto py-22 px-6 flex flex-wrap items-center gap-y-12 gap-x-18 max-[760px]:py-14! max-[760px]:px-5!">
+    <div class="flex-[1_1_420px] bg-gci-50 border border-line-soft text-ink rounded-2xl p-9 flex flex-col gap-5 max-[760px]:p-6!"><svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" class="text-gci-700" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      <div>
+        <div class="text-[13px] font-semibold text-ink-muted font-display">{{ t.tec_reservaciones_daniel_vazquez }}</div>
+        <div class="font-display text-4xl font-bold text-gci-700 lg:text-[44px]"><a class="text-gci-700" href="tel:+528120106299">81-2010-6299</a></div><a class="inline-block mt-1 text-[17px] font-semibold text-gci-950 underline underline-offset-4 wrap-anywhere" href="mailto:reservaciones@gci-mexico.com">reservaciones@gci-mexico.com</a>
+        <div class="mt-3.5 text-[13px] font-semibold text-ink-muted font-display">{{ t.tec_linea_secundaria_oficina }}</div><a class="font-display text-2xl font-semibold text-ink" href="tel:+528183696821">(81) 8369-6821</a></div>
+      <div class="grid grid-cols-[minmax(0px,1fr)] gap-4 border-t border-t-line pt-5">
+        <div>
+          <div class="font-display text-4xl font-bold leading-none text-gci-950">{{ t.tec_lv }}</div>
+          <div class="mt-1 text-sm text-ink-soft">{{ t.tec_9_00_18_00 }}</div>
+        </div>
+      </div>
+    </div>
+    <div class="flex-[1_1_480px] flex flex-col gap-3.5">
+      <p class="m-0 font-display text-[40px] leading-none font-bold text-gci-500">02</p>
+      <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.tec_reserva_telefono }}</h2>
+      <p class="m-0 text-[17px] leading-[1.7] text-ink-soft-soft">{{ t.tec_si_visitante_prefiere_nosotros }}</p>
+    </div>
+  </div>
+</section>
+<section class="bg-subtle" id="t3">
+  <div class="max-w-[1240px] my-0 mx-auto py-22 px-6 flex flex-wrap items-center gap-y-12 gap-x-18 max-[760px]:py-14! max-[760px]:px-5!">
+    <div class="flex-[1_1_480px] flex flex-col gap-3.5">
+      <p class="m-0 font-display text-[40px] leading-none font-bold text-gci-500">03</p>
+      <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.tec_confirmacion_reservacion }}</h2>
+      <p class="m-0 text-[17px] leading-[1.7] text-ink-soft-soft">{{ t.tec_cada_reservacion_procesamos_linea }}</p>
+      <p class="m-0 text-[17px] leading-[1.7] text-ink-soft-soft">{{ t.tec_correo_incluye_clave_confirmacion }}</p>
+    </div>
+    <div class="flex-[1_1_420px] bg-white rounded-2xl border border-line p-7 shadow-card flex flex-col gap-1.5">
+      <div class="flex items-center gap-3 mb-3">
+        <img class="h-7.5 w-auto block" src="img/195051bac01cb7d8f16f5f33df9aa1ed.png" alt="GCI">
+        <div>
+          <div class="text-xs text-ink-muted">{{ t.tec_gci_reservaciones }}</div>
+          <div class="text-base font-semibold text-ink font-display">{{ t.tec_reservacion_esta_confirmada }}</div>
+        </div>
+      </div>
+      <div class="flex justify-between gap-3 py-2.5 px-0 border-t border-t-line text-sm"><span class="text-ink-soft">{{ t.tec_clave_confirmacion_hotel }}</span><strong class="text-ink">••••••</strong></div>
+      <div class="flex justify-between gap-3 py-2.5 px-0 border-t border-t-line text-sm"><span class="text-ink-soft">Hotel</span><strong class="text-ink">{{ t.tec_hotel_sede_evento }}</strong></div>
+      <div class="flex justify-between gap-3 py-2.5 px-0 border-t border-t-line text-sm"><span class="text-ink-soft">{{ t.tec_llegada_salida }}</span><strong class="text-ink">{{ t.tec_fechas_viaje }}</strong></div>
+      <div class="flex justify-between gap-3 py-2.5 px-0 border-t border-t-line text-sm"><span class="text-ink-soft">{{ t.tec_politica_cancelacion }}</span><strong class="text-ink">{{ t.tec_incluida }}</strong></div>
+      <div class="flex justify-between gap-3 py-2.5 px-0 border-t border-t-line text-sm"><span class="text-ink-soft">{{ t.tec_informacion_viaje }}</span><strong class="text-ink">{{ t.tec_incluida }}</strong></div>
+    </div>
+  </div>
+</section>
+<section class="bg-gci-50 text-ink" id="t4">
+  <div class="max-w-[1240px] my-0 mx-auto py-24 px-6 flex flex-col gap-10 max-[760px]:py-14! max-[760px]:px-5!">
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] gap-y-6 gap-x-16 items-end">
+      <div class="flex flex-col gap-3.5">
+        <p class="m-0 font-display text-[40px] leading-none font-bold text-gci-500">04</p>
+        <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.tec_procesamiento_estadisticas }}</h2>
+      </div>
+      <p class="m-0 text-[17px] leading-[1.7] text-ink-soft">{{ t.tec_informacion_genera_nuestra_operacion }}</p>
+    </div>
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(270px,1fr))] gap-4">
+      <div class="bg-white border border-line-soft rounded-2xl p-5 flex gap-3.5 shadow-step items-start"><span class="font-display text-xl font-bold text-gci-500 leading-[1.2]">01</span><span class="text-[15px] font-semibold leading-[1.4] text-ink">{{ t.tec_numero_exacto_asistentes_foraneos }}</span></div>
+      <div class="bg-white border border-line-soft rounded-2xl p-5 flex gap-3.5 shadow-step items-start"><span class="font-display text-xl font-bold text-gci-500 leading-[1.2]">02</span><span class="text-[15px] font-semibold leading-[1.4] text-ink">{{ t.tec_estado_cuenta_habitaciones_reservadas }}</span></div>
+      <div class="bg-white border border-line-soft rounded-2xl p-5 flex gap-3.5 shadow-step items-start"><span class="font-display text-xl font-bold text-gci-500 leading-[1.2]">03</span><span class="text-[15px] font-semibold leading-[1.4] text-ink">{{ t.tec_hoteles_hospedan_invitados }}</span></div>
+      <div class="bg-white border border-line-soft rounded-2xl p-5 flex gap-3.5 shadow-step items-start"><span class="font-display text-xl font-bold text-gci-500 leading-[1.2]">04</span><span class="text-[15px] font-semibold leading-[1.4] text-ink">{{ t.tec_reservaciones_confirmadas_antes_evento }}</span></div>
+      <div class="bg-white border border-line-soft rounded-2xl p-5 flex gap-3.5 shadow-step items-start"><span class="font-display text-xl font-bold text-gci-500 leading-[1.2]">05</span><span class="text-[15px] font-semibold leading-[1.4] text-ink">{{ t.tec_lugar_origen_mayoria_invitados }}</span></div>
+      <div class="bg-white border border-line-soft rounded-2xl p-5 flex gap-3.5 shadow-step items-start"><span class="font-display text-xl font-bold text-gci-500 leading-[1.2]">06</span><span class="text-[15px] font-semibold leading-[1.4] text-ink">{{ t.tec_cortesias_generadas_nuestra_oficina }}</span></div>
+      <div class="bg-white border border-line-soft rounded-2xl p-5 flex gap-3.5 shadow-step items-start"><span class="font-display text-xl font-bold text-gci-500 leading-[1.2]">07</span><span class="text-[15px] font-semibold leading-[1.4] text-ink">{{ t.tec_derrama_economica_industria_hotelera }}</span></div>
+      <div class="bg-gci-950 rounded-2xl p-5 text-white flex flex-col justify-center gap-1.5"><span class="text-[13px] font-semibold text-gci-50/80 font-display">{{ t.tec_disponibles_24_7 }}</span><span class="text-[15px] font-semibold leading-[1.4]">{{ t.tec_reportes_tiempo_real_antes }}</span></div>
+    </div>
+  </div>
+</section>
+<section class="bg-subtle" id="convenios">
+  <div class="max-w-[1240px] my-0 mx-auto py-22 px-6 max-[760px]:py-14! max-[760px]:px-5!">
+    <p class="eyebrow mt-0 mx-0 mb-3 justify-center"><span class="h-[3px] w-7 bg-gci-500"></span>{{ t.tec_hoteles_convenio }}</p>
+    <h2 class="mt-0 mx-0 mb-4 text-center text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.tec_nuestros_principales_convenios }}</h2>
+    <p class="mt-0 mx-auto mb-12 max-w-[720px] text-[17px] leading-[1.6] text-center text-ink-soft">{{ t.tec_estos_son_principales_hoteles }}</p>
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(min(320px,100%),1fr))] gap-6 items-start">
+      <div class="bg-white rounded-2xl border border-line-soft p-7 shadow-card flex flex-col gap-3.5">
+        <div class="flex flex-col gap-1.5 pb-1 border-b-[3px] border-b-gci-500">
+          <h3 class="m-0 text-xl font-semibold text-ink font-display lg:text-[22px]">Monterrey</h3><span class="text-sm font-semibold text-gci-700">{{ t.tec_8_hoteles_convenio }}</span></div>
+        <ul class="m-0 p-0 list-none text-[15px] text-ink">
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Holiday Inn Parque Fundidora</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Crowne Plaza</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Antaris Cintermex</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Holiday Inn Express Fundidora</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">TRU by Hilton Fundidora</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Fiesta Inn Fundidora</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">{{ t.tec_one_fiesta_inn_tecnologico }}</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">{{ t.tec_safi_centro_valle_metropolitan }}</li>
+        </ul>
+      </div>
+      <div class="bg-white rounded-2xl border border-line-soft p-7 shadow-card flex flex-col gap-3.5">
+        <div class="flex flex-col gap-1.5 pb-1 border-b-[3px] border-b-gci-500">
+          <h3 class="m-0 text-xl font-semibold text-ink font-display lg:text-[22px]">{{ t.tec_ciudad_mexico }}</h3><span class="text-sm font-semibold text-gci-700">{{ t.tec_11_hoteles_convenio }}</span></div>
+        <ul class="m-0 p-0 list-none text-[15px] text-ink">
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Fiesta Americana Toreo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Fiesta Americana Reforma</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Fiesta Inn Naucalpan</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Fiesta Inn Insurgentes Viaducto</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Grand Fiesta Americana Chapultepec</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">{{ t.tec_novotel_mexico_toreo }}</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">{{ t.tec_courtyard_mexico_toreo }}</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Holiday Inn Express Toreo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Presidente InterContinental Polanco</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">{{ t.tec_hyatt_regency_mexico }}</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Alteza Polanco</li>
+        </ul>
+      </div>
+      <div class="bg-white rounded-2xl border border-line-soft p-7 shadow-card flex flex-col gap-3.5">
+        <div class="flex flex-col gap-1.5 pb-1 border-b-[3px] border-b-gci-500">
+          <h3 class="m-0 text-xl font-semibold text-ink font-display lg:text-[22px]">Guadalajara</h3><span class="text-sm font-semibold text-gci-700">{{ t.tec_11_hoteles_convenio }}</span></div>
+        <ul class="m-0 p-0 list-none text-[15px] text-ink">
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Barceló Guadalajara</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">The Westin Guadalajara</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Guadalajara Plaza Expo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Ibis Guadalajara Expo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">City Express Plus Guadalajara Expo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">{{ t.tec_fiesta_inn_one_guadalajara }}</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Fiesta Americana Guadalajara</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Voco Guadalajara Expo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Hampton by Hilton Guadalajara Expo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">RIU Guadalajara Plaza</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Indigo Guadalajara Expo</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="max-w-[1240px] my-0 mx-auto py-22 px-6 flex flex-wrap items-center justify-between gap-y-6 gap-x-12 max-[760px]:py-14! max-[760px]:px-5!">
+  <div class="flex-[1_1_520px] flex flex-col gap-3">
+    <p class="eyebrow m-0"><span class="h-[3px] w-7 bg-gci-500"></span>{{ t.tec_organizas_evento }}</p>
+    <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.tec_pon_nuestra_tecnologia_trabajar }}</h2>
+  </div>
+  <div class="flex flex-wrap gap-3.5"><a class="btn" href="{{ t.url_inicio }}#contacto">{{ t.tec_contacto }}</a><a class="btn-outline" href="{{ t.url_servicios }}">{{ t.tec_ver_servicios }}</a></div>
+</section>
+</div>
+{% endblock %}

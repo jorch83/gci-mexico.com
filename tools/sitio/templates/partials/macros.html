@@ -1,0 +1,12 @@
+{% from 'partials/iconos.html' import icono %}
+
+{# Aviso de «solicitud enviada» #}
+{% macro aviso_enviado(titulo, texto) %}
+<div class="sent">
+  <span class="flex size-11 shrink-0 items-center justify-center rounded-full bg-white text-gci-950">{{ icono('palomita', 22) }}</span>
+  <span class="flex flex-col gap-1">
+    <strong class="font-display text-[17px] font-bold text-gci-950">{{ titulo }}</strong>
+    <span class="text-sm leading-normal text-ink-soft">{{ texto }}</span>
+  </span>
+</div>
+{% endmacro %}

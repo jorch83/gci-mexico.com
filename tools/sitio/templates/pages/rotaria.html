@@ -1,0 +1,165 @@
+{% extends 'layout_sub.html' %}
+{% block contenido %}
+<section class="res-bg text-white">
+  <div class="max-w-[1240px] my-0 mx-auto py-24 px-6 flex flex-col gap-5 max-[760px]:py-14! max-[760px]:px-5!">
+    <p class="eyebrow m-0 text-white"><span class="h-[3px] w-7 bg-white"></span>{{ t.rot_reserva_hospedaje_evento_oficial }}</p>
+    <h1 class="m-0 max-w-[820px] font-display text-4xl leading-[1.08] font-bold tracking-[-1px] lg:text-[54px]">{{ t.rot_hotel_conferencia_rotaria_distrito }}</h1>
+    <p class="m-0 max-w-[640px] text-lg leading-relaxed text-canvas">{{ t.rot_gci_sede_oficial_reservaciones }}</p>
+    <div class="flex flex-wrap gap-3 text-sm font-bold"><span class="bg-white/15 border border-white/35 py-2.5 px-4 rounded-full">{{ t.rot_fechas_2027 }}</span><span class="bg-white/15 border border-white/35 py-2.5 px-4 rounded-full">Monterrey, N.L.</span><span class="bg-white/15 border border-white/35 py-2.5 px-4 rounded-full">{{ t.rot_tarifas_preferenciales }}</span></div>
+    <div class="flex flex-wrap gap-3.5 pt-2"><a class="btn" href="#hoteles">{{ t.rot_ver_hoteles }}</a><a class="btn-outline border-white text-white hover:bg-white/10" href="#reservar">{{ t.rot_solicitar_reserva }}</a></div>
+    <div class="mt-7 flex flex-col gap-3">
+      <p class="m-0 text-[13px] font-semibold text-white font-display">{{ t.rot_hospedaje_3_pasos }}</p>
+      <div class="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-3.5">
+        <div class="flex gap-3.5 items-start bg-gci-night/60 border border-white/28 backdrop-blur-[8px] rounded-2xl py-4.5 px-5">
+          <span class="shrink-0 w-10 h-10 rounded-full bg-white text-gci-950 font-display text-xl font-bold flex items-center justify-center">1</span>
+          <div class="flex flex-col gap-1"><span class="text-[15px] font-semibold font-display">{{ t.rot_elige_hotel }}</span><span class="text-sm leading-[1.45] text-white/90">{{ t.rot_compara_ubicacion_servicios_tarifa }}</span></div>
+        </div>
+        <div class="flex gap-3.5 items-start bg-gci-night/60 border border-white/28 backdrop-blur-[8px] rounded-2xl py-4.5 px-5">
+          <span class="shrink-0 w-10 h-10 rounded-full bg-white text-gci-950 font-display text-xl font-bold flex items-center justify-center">2</span>
+          <div class="flex flex-col gap-1"><span class="text-[15px] font-semibold font-display">{{ t.rot_reserva }}</span><span class="text-sm leading-[1.45] text-white/90">{{ t.rot_linea_telefono_nuestro_equipo }}</span></div>
+        </div>
+        <div class="flex gap-3.5 items-start bg-gci-night/60 border border-white/28 backdrop-blur-[8px] rounded-2xl py-4.5 px-5">
+          <span class="shrink-0 w-10 h-10 rounded-full bg-white text-gci-950 font-display text-xl font-bold flex items-center justify-center">3</span>
+          <div class="flex flex-col gap-1"><span class="text-[15px] font-semibold font-display">{{ t.rot_recibe_confirmacion }}</span><span class="text-sm leading-[1.45] text-white/90">{{ t.rot_correo_menos_24_horas }}</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="max-w-[1240px] my-0 mx-auto py-22 px-6 flex flex-col gap-10 max-[760px]:py-14! max-[760px]:px-5!" id="hoteles">
+  <div class="flex flex-wrap items-end justify-between gap-4">
+    <div class="flex flex-col gap-3">
+      <p class="eyebrow m-0"><span class="h-[3px] w-7 bg-gci-500"></span>{{ t.rot_hoteles_oficiales }}</p>
+      <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.rot_elige_donde_hospedarte }}</h2>
+    </div>
+    <p class="m-0 text-[15px] max-w-[420px] leading-[1.6]">{{ t.rot_5_hoteles_convenio_gci }}</p>
+  </div>
+  <div class="flex gap-3.5 items-start bg-gci-50 border border-line rounded-[10px] py-4.5 px-5 text-ink-soft"><svg class="shrink-0 mt-0.5" width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#114735" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
+    <p class="m-0 text-sm leading-[1.6]"><strong>{{ t.rot_aviso_sobre_tarifas }}</strong> {{ t.rot_precios_mostrados_son_referencia }}</p>
+  </div>
+  <div class="grid grid-cols-[repeat(auto-fit,minmax(min(320px,100%),1fr))] gap-6 items-start">
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block" src="img/d4017b056060395643aa73cba2d0df6e.jpg" alt="Fiesta Inn Fundidora"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">{{ t.rot_zona_fundidora }}</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Fiesta Inn Fundidora</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.rot_zona_fundidora_aprox_2 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.rot_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.rot_estandar }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.rot_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.rot_desde }} </span>{{ t.rot_1_600 }}<span class="text-[15px]">{{ t.rot_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.rot_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.rot_reservar }}</a></div>
+      </div>
+    </div>
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block" src="img/951e2741e119f7f7995dc3ab256d3334.jpg" alt="TRU by Hilton Monterrey Fundidora"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">{{ t.rot_zona_fundidora }}</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">TRU by Hilton Monterrey Fundidora</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.rot_zona_fundidora_aprox_0 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.rot_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.rot_estandar_desayuno }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.rot_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.rot_desde }} </span>{{ t.rot_1_900 }}<span class="text-[15px]">{{ t.rot_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.rot_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.rot_reservar }}</a></div>
+      </div>
+    </div>
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block" src="img/e97d8c06eb718c8b8160dfce5357d50f.jpg" alt="Antarisuite Cintermex by Luxor Hotels"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">Cintermex</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Antarisuite Cintermex by Luxor Hotels</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.rot_zona_cintermex_aprox_0 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.rot_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.rot_estandar }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.rot_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.rot_desde }} </span>{{ t.rot_2_000 }}<span class="text-[15px]">{{ t.rot_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.rot_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.rot_reservar }}</a></div>
+      </div>
+    </div>
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block" src="img/17c8c621ca3cba551b3cbc93f8490add.jpg" alt="Holiday Inn Parque Fundidora"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">{{ t.rot_zona_fundidora }}</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Holiday Inn Parque Fundidora</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.rot_zona_fundidora_aprox_0_2 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.rot_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.rot_estandar }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.rot_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.rot_desde }} </span>{{ t.rot_2_400 }}<span class="text-[15px]">{{ t.rot_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.rot_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.rot_reservar }}</a></div>
+      </div>
+    </div>
+    <div class="bg-white border border-line rounded-2xl overflow-hidden flex flex-col">
+      <div class="relative">
+        <img class="w-full h-[210px] object-cover block" src="img/575373fc22306a36a1b5e3d35e711363.jpg" alt="Holiday Inn Express Monterrey Fundidora"><span class="absolute top-3.5 left-3.5 text-[13px] font-semibold py-1.5 px-3 rounded-full bg-white text-ink font-display">{{ t.rot_zona_fundidora }}</span></div>
+      <div class="p-6 flex flex-col gap-3 flex-1">
+        <h3 class="m-0 text-xl font-semibold text-ink max-[760px]:text-xl! font-display">Holiday Inn Express Monterrey Fundidora</h3>
+        <p class="m-0 text-sm font-semibold text-ink">{{ t.rot_zona_fundidora_aprox_0_2 }}</p>
+        <div class="flex flex-wrap gap-2"><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.rot_convenio_gci }}</span><span class="text-[13px] font-bold py-1.5 px-2.5 rounded-2xl bg-subtle text-gci-950">{{ t.rot_estandar_desayuno }}</span></div>
+        <div class="mt-auto pt-3.5 border-t border-t-line flex items-center justify-between gap-3">
+          <div>
+            <div class="text-[13px] font-bold text-ink">{{ t.rot_tarifa_preferencial }}</div>
+            <div class="font-display text-2xl font-bold text-gci-950"><span class="font-sans text-[13px] font-semibold">{{ t.rot_desde }} </span>{{ t.rot_2_900 }}<span class="text-[15px]">{{ t.rot_mxn }}</span> <span class="font-sans text-[13px] font-semibold">{{ t.rot_noche }}</span></div>
+          </div><a class="btn" href="#reservar">{{ t.rot_reservar }}</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="bg-subtle">
+  <div class="max-w-[1240px] my-0 mx-auto py-22 px-6 flex flex-col gap-10 max-[760px]:py-14! max-[760px]:px-5!">
+    <div class="flex flex-col gap-3">
+      <p class="eyebrow m-0"><span class="h-[3px] w-7 bg-gci-500"></span>{{ t.rot_logistica_viaje }}</p>
+      <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.rot_hospedaje_servicio }}</h2>
+    </div>
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(260px,1fr))] gap-5">
+      <div class="bg-white border border-line rounded-2xl p-7 flex flex-col gap-3.5">
+        <span class="w-13 h-13 rounded-full bg-subtle flex items-center justify-center shrink-0"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#114735" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V4h11v17M15 9h5v12M2 21h20M7 8h2M11 8h1M7 12h2M11 12h1M7 16h2M11 16h1"/></svg></span>
+        <h3 class="m-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.rot_hoteles_tarifa_especial }}</h3>
+        <p class="m-0 text-[15px] leading-[1.6] text-ink-soft">{{ t.rot_hoteles_zona_fundidora_cintermex }}</p><span class="self-start text-[13px] font-semibold py-1.5 px-3 rounded-full bg-gci-50 text-ink font-display">{{ t.rot_disponible }}</span></div>
+      <div class="bg-white border border-line rounded-2xl p-7 flex flex-col gap-3.5">
+        <span class="w-13 h-13 rounded-full bg-subtle flex items-center justify-center shrink-0"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#114735" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+        <h3 class="m-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.rot_garantia_servicio_gci }}</h3>
+        <p class="m-0 text-[15px] leading-[1.6] text-ink-soft">{{ t.rot_si_hay_error_reservacion }}</p><span class="self-start text-[13px] font-semibold py-1.5 px-3 rounded-full bg-gci-50 text-ink font-display">{{ t.rot_incluida }}</span></div>
+    </div>
+  </div>
+</section>
+<section class="bg-gci-50 text-ink" id="reservar">
+  <div class="max-w-[1240px] my-0 mx-auto py-18 px-6 flex flex-wrap items-start justify-between gap-y-8 gap-x-12 max-[760px]:py-14! max-[760px]:px-5!">
+    <div class="flex-[1_1_340px] flex flex-col gap-4">
+      <p class="eyebrow m-0"><span class="w-7 h-[3px] bg-gci-500"></span>{{ t.rot_solicitud_reserva }}</p>
+      <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.rot_solicita_reserva }}</h2>
+      <p class="m-0 text-base leading-[1.6] text-ink-soft">{{ t.rot_llena_formulario_nuestro_equipo }}</p>
+      <p class="mt-2 mx-0 mb-0 text-sm font-bold text-ink">{{ t.rot_prefieres_hablar_alguien }}</p>
+      <div class="flex flex-wrap gap-3"><a class="btn" href="tel:+528120106299">81-2010-6299</a><a class="btn-outline" href="https://wa.me/528120106299">Whatsapp</a></div>
+    </div>
+    <form class="flex-[1_1_560px] bg-white border border-line rounded-2xl p-8 shadow-card flex flex-col gap-3.5" x-data="{ enviado: false }"><template x-if="!enviado"><div class="flex flex-col gap-3.5">
+      <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.rot_evento }}</span><input class="w-full font-sans text-[15px] border border-field rounded-[10px] py-3 px-3.5 bg-gci-50 font-bold text-ink" type="text" readonly="" value="{{ t.rot_conferencia_rotaria_distrito_4130 }}"></label>
+      <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">Hotel</span><select class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5"><option value="">{{ t.rot_selecciona_hotel }}</option><option>Fiesta Inn Fundidora</option><option>TRU by Hilton Monterrey Fundidora</option><option>Antarisuite Cintermex by Luxor Hotels</option><option>Holiday Inn Parque Fundidora</option><option>Holiday Inn Express Monterrey Fundidora</option><option>{{ t.rot_sin_preferencia_recomiendenme }}</option></select></label>
+      <div class="grid grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))] gap-3.5">
+        <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.rot_llegada }}</span><input class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5" type="date"></label>
+        <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.rot_salida }}</span><input class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5" type="date"></label>
+      </div>
+      <div class="grid grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))] gap-3.5">
+        <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.rot_habitaciones }}</span><select class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5"><option>1</option><option>2</option><option>3</option><option>4</option><option>{{ t.rot_5_mas }}</option></select></label>
+        <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.rot_personas_habitacion }}</span><select class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5"><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+      </div>
+      <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.rot_nombre_completo }}</span><input class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5" type="text"></label>
+      <div class="grid grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))] gap-3.5">
+        <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.rot_correo }}</span><input class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5" type="email"></label>
+        <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.rot_telefono }}</span><input class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5" type="tel"></label>
+      </div>
+      <label class="flex flex-col gap-1.5"><span class="text-[13px] font-bold text-ink">{{ t.rot_comentarios_opcional }}</span><textarea class="w-full font-sans text-[15px] text-ink bg-white border border-field rounded-[10px] py-3 px-3.5 resize-y" rows="3" placeholder="{{ t.rot_tipo_cama_hora_llegada }}"></textarea></label><button @click="enviado = true" class="btn" type="button">{{ t.rot_enviar_solicitud }}</button>
+      <p class="m-0 text-[13px] leading-[1.5] text-ink-soft">{{ t.rot_esto_solicitud_todavia_no }}</p>
+    </div></template><template x-if="enviado"><div class="flex flex-col items-center text-center gap-3.5 py-7 px-2">
+      <span class="w-16 h-16 rounded-full bg-gci-50 flex items-center justify-center"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#329939" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"/></svg></span>
+      <h3 class="m-0 text-2xl font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.rot_recibimos_solicitud }}</h3>
+      <p class="m-0 text-[15px] leading-[1.6] text-ink-soft max-w-[440px]">{{ t.rot_te_enviamos_correo_resumen }}</p>
+      <p class="m-0 text-[13px] text-ink-muted">{{ t.rot_si_no_ves_correo }}</p><button @click="enviado = false" class="cursor-pointer bg-transparent border-[2px] border-gci-950 text-ink py-3 px-5 rounded-[10px] text-sm font-semibold font-display" type="button">{{ t.rot_enviar_otra_solicitud }}</button></div></template></form>
+  </div>
+</section>
+{% endblock %}

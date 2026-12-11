@@ -1,42 +1,337 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EN · GCI – Reservaciones</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&amp;family=Oswald:wght@500;600&amp;display=swap" rel="stylesheet"><style>
-body{margin:0;background:#ffffff}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-[id]{scroll-margin-top:96px}
-a{color:#14532D;text-decoration:none}a:hover{color:#14532D}
-.tec-bg{background-color:#14532D;background-image:linear-gradient(80deg,rgba(20,83,45,0.95) 40%,rgba(20,83,45,0.6) 90%),url(img/f155bdf2c0c2b98ba8be3f5ab0eb7e30.jpg);background-size:cover;background-position:center}
-
-@media (max-width: 760px){
-h1{font-size:36px!important;line-height:1.08!important}
-h2{font-size:28px!important;line-height:1.15!important}
-h3{font-size:20px!important}
-[style*="padding: 96px 24px"],[style*="padding: 88px 24px"],[style*="padding: 72px 24px"]{padding-top:56px!important;padding-bottom:56px!important;padding-left:20px!important;padding-right:20px!important}
-[style*="padding: 112px 24px 104px"],[style*="padding: 104px 24px 104px"]{padding:56px 20px 64px!important}
-[style*="padding: 36px"],[style*="padding: 40px"],[style*="padding: 44px"]{padding:24px!important}
-[style*="font-size: 56px"],[style*="font-size: 52px"]{font-size:40px!important}
-[style*="font-size: 44px"]{font-size:34px!important}
-[style*="font-size: 24px; line-height: 1.35"],[style*="font-size: 24px; line-height: 1.4"]{font-size:19px!important}
-header nav{width:100%;flex-wrap:nowrap!important;overflow-x:auto;gap:18px!important;padding-bottom:4px;white-space:nowrap}
-header nav a{flex-shrink:0}
-.util-cities{display:none!important}
-.flip-card{height:320px!important}
-img[style*="min-height: 380px"]{min-height:240px!important;max-height:260px}
-}
-.mnav-t{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
-.mnav-b,.mbar2{display:none}
-@media (max-width: 900px){.mnav-b{display:flex!important;cursor:pointer;width:44px;height:44px;align-items:center;justify-content:center;border:1px solid rgba(20,83,45,0.2);border-radius:10px}header nav{display:none!important}.mnav-t:checked~nav{display:flex!important;flex-direction:column!important;align-items:stretch!important;width:100%;overflow:visible!important;white-space:normal!important;gap:0!important;padding-top:8px}.mnav-t:checked~nav a{padding:13px 0;border-bottom:1px solid rgba(20,83,45,0.12);font-size:16px}.mbar2{display:flex!important}footer{padding-bottom:76px}}
-</style>
+<title>GCI – Technology</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+<script defer src="js/app.js"></script>
+<script defer src="js/alpine.min.js"></script>
 </head>
 <body>
-<div id="top" style="font-family: Montserrat, Arial, sans-serif; color: rgb(20, 83, 45); background: rgb(255, 255, 255); width: 100%;"><div style="background: rgb(255, 255, 255); color: rgb(20, 83, 45); border-bottom: 1px solid rgba(20, 83, 45, 0.15); font-size: 12px; font-weight: 600; letter-spacing: 1px;"><div style="max-width: 1240px; margin: 0px auto; padding: 10px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px;"><span class="util-cities">MONTERREY, NUEVO LEÓN, MEXICO</span><span style="display: flex; gap: 20px;"><a href="Tecnologia.html" style="color: rgb(20, 83, 45);">ESPAÑOL</a><a href="#top" style="color: rgb(20, 83, 45); border-bottom: 2px solid rgb(95, 211, 138);">ENGLISH</a></span></div></div><header style="background: rgb(255, 255, 255); border-bottom: 1px solid rgba(20, 83, 45, 0.15); position: sticky; top: 0px; z-index: 5;"><div style="max-width: 1240px; margin: 0px auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;"><a href="index-en.html#inicio" aria-label="GCI home" style="display: flex; align-items: center; gap: 12px;"><img src="img/195051bac01cb7d8f16f5f33df9aa1ed.png" alt="GCI" style="height: 46px; width: auto; display: block;"></a><input type="checkbox" id="mnav" class="mnav-t"><label for="mnav" class="mnav-b" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#14532D" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></label><nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 26px; font-size: 14px; font-weight: 700;"><a href="index-en.html" style="color: rgb(20, 83, 45);">Home</a><a href="Servicios-en.html" style="color: rgb(20, 83, 45);">Services</a><a href="#top" style="color: rgb(20, 83, 45);">Reservations</a><a href="Nosotros-en.html#nosotros" style="color: rgb(20, 83, 45);">About us</a><a href="Nosotros-en.html#antecedentes" style="color: rgb(20, 83, 45);">Experience</a><a href="index-en.html#contacto" style="background: rgb(20, 83, 45); color: rgb(255, 255, 255); padding: 12px 20px; border-radius: 6px; letter-spacing: 0.5px;">CONTACT</a></nav></div></header><section class="tec-bg" style="color: rgb(255, 255, 255);"><div style="max-width: 1240px; margin: 0px auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 20px;"><p style="margin: 0px; display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: rgb(95, 211, 138);"><span style="width: 28px; height: 3px; background: rgb(95, 211, 138);"></span>RESERVATIONS</p><h1 style="margin: 0px; font-size: 56px; line-height: 1.05; font-weight: 800; text-transform: uppercase; max-width: 860px;">Fast, easy and secure reservations<span style="color: rgb(95, 211, 138);">.</span></h1><p style="margin: 0px; font-size: 24px; font-weight: 700;">Our technology at your service: fast, easy and efficient.</p></div></section><section style="max-width: 1240px; margin: 0px auto; padding: 72px 24px 56px; display: flex; flex-direction: column; gap: 48px;"><p style="margin: 0px; font-size: 20px; line-height: 1.6; color: rgb(20, 83, 45); font-weight: 600; max-width: 980px;">Over the years, and based on our experience, we developed a reservation system along with standards and procedures that let us serve organizers and visitors practically, efficiently and effectively anywhere in the country.</p><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px;"><div style="border-top: 4px solid rgb(95, 211, 138); background: rgba(20, 83, 45, 0.05); border-radius: 10px; padding: 24px;"><div style="font-family: Oswald, sans-serif; font-size: 44px; font-weight: 600; line-height: 1; color: rgb(20, 83, 45);">24/7</div><div style="font-size: 13px; font-weight: 800; letter-spacing: 1px; margin-top: 8px;">ONLINE BOOKING</div></div><div style="border-top: 4px solid rgb(95, 211, 138); background: rgba(20, 83, 45, 0.05); border-radius: 10px; padding: 24px;"><div style="font-family: Oswald, sans-serif; font-size: 44px; font-weight: 600; line-height: 1; color: rgb(20, 83, 45);">MON–FRI</div><div style="font-size: 13px; font-weight: 800; letter-spacing: 1px; margin-top: 8px;">PHONE SUPPORT, 9 AM TO 6 PM</div></div><div style="border-top: 4px solid rgb(95, 211, 138); background: rgba(20, 83, 45, 0.05); border-radius: 10px; padding: 24px;"><div style="font-family: Oswald, sans-serif; font-size: 44px; font-weight: 600; line-height: 1; color: rgb(20, 83, 45);">24 H</div><div style="font-size: 13px; font-weight: 800; letter-spacing: 1px; margin-top: 8px;">EMAIL CONFIRMATION</div></div><div style="border-top: 4px solid rgb(95, 211, 138); background: rgba(20, 83, 45, 0.05); border-radius: 10px; padding: 24px;"><div style="font-family: Oswald, sans-serif; font-size: 44px; font-weight: 600; line-height: 1; color: rgb(20, 83, 45);">7</div><div style="font-size: 13px; font-weight: 800; letter-spacing: 1px; margin-top: 8px;">KEY REPORTS FOR YOUR EVENT</div></div></div></section><section id="t1" style="background: rgba(20, 83, 45, 0.05);"><div style="max-width: 1240px; margin: 0px auto; padding: 88px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 72px;"><div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 14px;"><p style="margin: 0px; font-family: Oswald, sans-serif; font-size: 22px; font-weight: 600; color: rgb(20, 83, 45);">01</p><h2 style="margin: 0px; font-size: 34px; line-height: 1.1; font-weight: 800; text-transform: uppercase; color: rgb(20, 83, 45);">Online booking<span style="color: rgb(95, 211, 138);">.</span></h2><p style="margin: 0px; font-size: 17px; line-height: 1.7; color: rgb(20, 83, 45);">We set up an online reservation platform that integrates with your event's official website. It shows all the hotel options we agreed to offer your attendees, with their features, services, location and rates.</p><p style="margin: 0px; font-size: 17px; line-height: 1.7; color: rgb(20, 83, 45);">That way your visitors book from their computer or phone, right on the event website, with the information they need to choose the hotel that suits them best.</p></div><div style="flex: 1 1 420px; background: rgb(255, 255, 255); border-radius: 12px; border: 1px solid rgba(20, 83, 45, 0.15); overflow: hidden;"><div style="display: flex; align-items: center; gap: 6px; padding: 12px 14px; background: rgba(20, 83, 45, 0.1);"><span style="width: 10px; height: 10px; border-radius: 5px; background: rgba(20, 83, 45, 0.3);"></span><span style="width: 10px; height: 10px; border-radius: 5px; background: rgba(20, 83, 45, 0.3);"></span><span style="width: 10px; height: 10px; border-radius: 5px; background: rgba(20, 83, 45, 0.3);"></span><span style="margin-left: 10px; flex: 1 1 0%; background: rgb(255, 255, 255); border-radius: 4px; font-size: 11px; color: rgb(20, 83, 45); padding: 4px 10px;">GCI reservation site</span></div><div style="padding: 20px; display: flex; flex-direction: column; gap: 10px;"><p style="margin: 0px 0px 4px; font-size: 12px; font-weight: 800; letter-spacing: 1px; color: rgb(20, 83, 45);">OFFICIAL EVENT HOTELS</p><div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px; border: 1px solid rgba(20, 83, 45, 0.15); border-radius: 8px;"><div style="display: flex; align-items: center; gap: 12px;"><span style="width: 44px; height: 44px; border-radius: 6px; background: rgba(20, 83, 45, 0.15); flex-shrink: 0;"></span><div><div style="font-size: 14px; font-weight: 800; color: rgb(20, 83, 45);">Headquarters hotel</div><div style="font-size: 12px; color: rgb(20, 83, 45);">Next to the venue · Preferential rate</div></div></div><span style="font-size: 12px; font-weight: 800; color: rgb(255, 255, 255); background: rgb(95, 211, 138); padding: 8px 12px; border-radius: 6px;">BOOK</span></div><div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px; border: 1px solid rgba(20, 83, 45, 0.15); border-radius: 8px;"><div style="display: flex; align-items: center; gap: 12px;"><span style="width: 44px; height: 44px; border-radius: 6px; background: rgba(20, 83, 45, 0.15); flex-shrink: 0;"></span><div><div style="font-size: 14px; font-weight: 800; color: rgb(20, 83, 45);">Hotel option 2</div><div style="font-size: 12px; color: rgb(20, 83, 45);">5 min from the venue · Breakfast included</div></div></div><span style="font-size: 12px; font-weight: 800; color: rgb(255, 255, 255); background: rgb(95, 211, 138); padding: 8px 12px; border-radius: 6px;">BOOK</span></div><div style="display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px; border: 1px solid rgba(20, 83, 45, 0.15); border-radius: 8px;"><div style="display: flex; align-items: center; gap: 12px;"><span style="width: 44px; height: 44px; border-radius: 6px; background: rgba(20, 83, 45, 0.15); flex-shrink: 0;"></span><div><div style="font-size: 14px; font-weight: 800; color: rgb(20, 83, 45);">Hotel option 3</div><div style="font-size: 12px; color: rgb(20, 83, 45);">Downtown · Shuttle to the event</div></div></div><span style="font-size: 12px; font-weight: 800; color: rgb(255, 255, 255); background: rgb(95, 211, 138); padding: 8px 12px; border-radius: 6px;">BOOK</span></div></div></div></div></section><section id="t2" style="background: rgb(255, 255, 255);"><div style="max-width: 1240px; margin: 0px auto; padding: 88px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 72px;"><div style="flex: 1 1 420px; background: rgb(240, 253, 244); border: 1px solid rgba(20, 83, 45, 0.15); color: rgb(20, 83, 45); border-radius: 12px; padding: 36px; display: flex; flex-direction: column; gap: 20px;"><svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z" fill="none" stroke="#15803D" stroke-width="1.8" stroke-linejoin="round"></path></svg><div><div style="font-size: 12px; font-weight: 800; letter-spacing: 1px; color: rgb(20, 83, 45);">RESERVATIONS · DANIEL VÁZQUEZ</div><div style="font-family: Oswald, sans-serif; font-size: 44px; font-weight: 600; color: rgb(21, 128, 61);"><a href="tel:+528120106299" style="color: rgb(21, 128, 61);">81-2010-6299</a></div><a href="mailto:reservaciones@gci-mexico.com" style="display: inline-block; margin-top: 4px; font-size: 17px; font-weight: 700; color: rgb(20, 83, 45); text-decoration: underline; overflow-wrap: anywhere;">reservaciones@gci-mexico.com</a><div style="margin-top: 14px; font-size: 12px; font-weight: 800; letter-spacing: 1px; color: rgb(20, 83, 45);">SECONDARY LINE (OFFICE)</div><a href="tel:+528183696821" style="font-family: Oswald, sans-serif; font-size: 26px; font-weight: 600; color: rgb(20, 83, 45);">(81) 8369-6821</a></div><div style="display: grid; grid-template-columns: minmax(0px, 1fr); gap: 16px; border-top: 1px solid rgba(255, 255, 255, 0.3); padding-top: 20px;"><div><div style="font-family: Oswald, sans-serif; font-size: 40px; font-weight: 600; line-height: 1;">MON–FRI</div><div style="font-size: 12px; font-weight: 800; letter-spacing: 1px; margin-top: 4px;">9 AM TO 6 PM</div></div></div></div><div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 14px;"><p style="margin: 0px; font-family: Oswald, sans-serif; font-size: 22px; font-weight: 600; color: rgb(20, 83, 45);">02</p><h2 style="margin: 0px; font-size: 34px; line-height: 1.1; font-weight: 800; text-transform: uppercase; color: rgb(20, 83, 45);">Booking by phone<span style="color: rgb(95, 211, 138);">.</span></h2><p style="margin: 0px; font-size: 17px; line-height: 1.7; color: rgb(20, 83, 45);">If a visitor prefers that we make the reservation, they can call our call center on our reservations line. Our agents assist them Monday to Friday, 9 a.m. to 6 p.m.</p></div></div></section><section id="t3" style="background: rgba(20, 83, 45, 0.05);"><div style="max-width: 1240px; margin: 0px auto; padding: 88px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px 72px;"><div style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 14px;"><p style="margin: 0px; font-family: Oswald, sans-serif; font-size: 22px; font-weight: 600; color: rgb(20, 83, 45);">03</p><h2 style="margin: 0px; font-size: 34px; line-height: 1.1; font-weight: 800; text-transform: uppercase; color: rgb(20, 83, 45);">Reservation confirmation<span style="color: rgb(95, 211, 138);">.</span></h2><p style="margin: 0px; font-size: 17px; line-height: 1.7; color: rgb(20, 83, 45);">Every reservation we process, online or through the call center, is confirmed by email within 24 hours.</p><p style="margin: 0px; font-size: 17px; line-height: 1.7; color: rgb(20, 83, 45);">The email includes the hotel confirmation number, cancellation policies, reservation details and useful information so your visitors can prepare for their trip.</p></div><div style="flex: 1 1 420px; background: rgb(255, 255, 255); border-radius: 12px; border: 1px solid rgba(20, 83, 45, 0.15); padding: 28px; display: flex; flex-direction: column; gap: 6px;"><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;"><img src="img/195051bac01cb7d8f16f5f33df9aa1ed.png" alt="GCI" style="height: 30px; width: auto; display: block;"><div><div style="font-size: 12px; color: rgb(20, 83, 45);">From: GCI Reservations</div><div style="font-size: 16px; font-weight: 800; color: rgb(20, 83, 45);">Your reservation is confirmed</div></div></div><div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0px; border-top: 1px solid rgba(20, 83, 45, 0.15); font-size: 14px;"><span style="color: rgb(20, 83, 45);">Hotel confirmation number</span><strong style="color: rgb(20, 83, 45);">••••••</strong></div><div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0px; border-top: 1px solid rgba(20, 83, 45, 0.15); font-size: 14px;"><span style="color: rgb(20, 83, 45);">Hotel</span><strong style="color: rgb(20, 83, 45);">Event headquarters hotel</strong></div><div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0px; border-top: 1px solid rgba(20, 83, 45, 0.15); font-size: 14px;"><span style="color: rgb(20, 83, 45);">Check-in · Check-out</span><strong style="color: rgb(20, 83, 45);">Your travel dates</strong></div><div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0px; border-top: 1px solid rgba(20, 83, 45, 0.15); font-size: 14px;"><span style="color: rgb(20, 83, 45);">Cancellation policy</span><strong style="color: rgb(20, 83, 45);">Included</strong></div><div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0px; border-top: 1px solid rgba(20, 83, 45, 0.15); font-size: 14px;"><span style="color: rgb(20, 83, 45);">Travel information</span><strong style="color: rgb(20, 83, 45);">Included</strong></div></div></div></section><section id="t4" style="background: rgb(240, 253, 244); color: rgb(17, 24, 39);"><div style="max-width: 1240px; margin: 0px auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px;"><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: 24px 64px; align-items: end;"><div style="display: flex; flex-direction: column; gap: 14px;"><p style="margin: 0px; font-family: Oswald, sans-serif; font-size: 22px; font-weight: 600; color: rgb(21, 128, 61);">04</p><h2 style="margin: 0px; font-size: 34px; line-height: 1.1; font-weight: 800; text-transform: uppercase; color: rgb(17, 24, 39);">Statistics processing<span style="color: rgb(21, 128, 61);">.</span></h2></div><p style="margin: 0px; font-size: 17px; line-height: 1.7; color: rgb(17, 24, 39);">The information our operation generates is very useful to our clients. Here are some examples of the data and statistics we process for your event:</p></div><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px;"><div style="background: rgb(255, 255, 255); border: 1px solid rgb(229, 231, 235); border-radius: 10px; padding: 20px; display: flex; gap: 14px; align-items: flex-start;"><span style="font-family: Oswald, sans-serif; font-size: 20px; font-weight: 600; color: rgb(20, 83, 45); line-height: 1.2;">01</span><span style="font-size: 15px; font-weight: 700; line-height: 1.4; color: rgb(20, 83, 45);">Exact number of out-of-town attendees</span></div><div style="background: rgb(255, 255, 255); border: 1px solid rgb(229, 231, 235); border-radius: 10px; padding: 20px; display: flex; gap: 14px; align-items: flex-start;"><span style="font-family: Oswald, sans-serif; font-size: 20px; font-weight: 600; color: rgb(20, 83, 45); line-height: 1.2;">02</span><span style="font-size: 15px; font-weight: 700; line-height: 1.4; color: rgb(20, 83, 45);">Statement of booked rooms</span></div><div style="background: rgb(255, 255, 255); border: 1px solid rgb(229, 231, 235); border-radius: 10px; padding: 20px; display: flex; gap: 14px; align-items: flex-start;"><span style="font-family: Oswald, sans-serif; font-size: 20px; font-weight: 600; color: rgb(20, 83, 45); line-height: 1.2;">03</span><span style="font-size: 15px; font-weight: 700; line-height: 1.4; color: rgb(20, 83, 45);">Which hotels your guests are staying at</span></div><div style="background: rgb(255, 255, 255); border: 1px solid rgb(229, 231, 235); border-radius: 10px; padding: 20px; display: flex; gap: 14px; align-items: flex-start;"><span style="font-family: Oswald, sans-serif; font-size: 20px; font-weight: 600; color: rgb(20, 83, 45); line-height: 1.2;">04</span><span style="font-size: 15px; font-weight: 700; line-height: 1.4; color: rgb(20, 83, 45);">Reservations confirmed before the event</span></div><div style="background: rgb(255, 255, 255); border: 1px solid rgb(229, 231, 235); border-radius: 10px; padding: 20px; display: flex; gap: 14px; align-items: flex-start;"><span style="font-family: Oswald, sans-serif; font-size: 20px; font-weight: 600; color: rgb(20, 83, 45); line-height: 1.2;">05</span><span style="font-size: 15px; font-weight: 700; line-height: 1.4; color: rgb(20, 83, 45);">Where most of your guests come from</span></div><div style="background: rgb(255, 255, 255); border: 1px solid rgb(229, 231, 235); border-radius: 10px; padding: 20px; display: flex; gap: 14px; align-items: flex-start;"><span style="font-family: Oswald, sans-serif; font-size: 20px; font-weight: 600; color: rgb(20, 83, 45); line-height: 1.2;">06</span><span style="font-size: 15px; font-weight: 700; line-height: 1.4; color: rgb(20, 83, 45);">Complimentary benefits generated by our office</span></div><div style="background: rgb(255, 255, 255); border: 1px solid rgb(229, 231, 235); border-radius: 10px; padding: 20px; display: flex; gap: 14px; align-items: flex-start;"><span style="font-family: Oswald, sans-serif; font-size: 20px; font-weight: 600; color: rgb(20, 83, 45); line-height: 1.2;">07</span><span style="font-size: 15px; font-weight: 700; line-height: 1.4; color: rgb(20, 83, 45);">Economic impact on the city's hotel industry</span></div><div style="background: rgb(20, 83, 45); border-radius: 10px; padding: 20px; display: flex; flex-direction: column; justify-content: center; gap: 6px;"><span style="font-size: 12px; font-weight: 800; letter-spacing: 1px; color: rgb(21, 128, 61);">AVAILABLE 24/7</span><span style="font-size: 15px; font-weight: 700; line-height: 1.4;">Real-time reports before, during and after the event</span></div></div></div></section><section id="convenios" style="background: rgba(20, 83, 45, 0.05);"><div style="max-width: 1240px; margin: 0px auto; padding: 88px 24px;"><p style="margin: 0px 0px 12px; display: flex; align-items: center; justify-content: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: rgb(20, 83, 45);"><span style="width: 28px; height: 3px; background: rgb(95, 211, 138);"></span>PARTNER HOTELS</p><h2 style="margin: 0px 0px 16px; font-size: 40px; font-weight: 800; text-align: center; text-transform: uppercase; color: rgb(20, 83, 45);">Our main hotel agreements<span style="color: rgb(95, 211, 138);">.</span></h2><p style="margin: 0px auto 48px; max-width: 720px; font-size: 17px; line-height: 1.6; text-align: center; color: rgb(20, 83, 45);">These are the main hotels we have current agreements with in Monterrey, Mexico City and Guadalajara.</p><div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr)); gap: 24px; align-items: start;"><div style="background: rgb(255, 255, 255); border-radius: 12px; padding: 28px; box-shadow: rgba(20, 83, 45, 0.08) 0px 10px 30px; display: flex; flex-direction: column; gap: 14px;"><div style="display: flex; flex-direction: column; gap: 6px; padding-bottom: 4px; border-bottom: 3px solid rgb(95, 211, 138);"><h3 style="margin: 0px; font-size: 22px; font-weight: 800; text-transform: uppercase; color: rgb(20, 83, 45);">Monterrey</h3><span style="font-size: 14px; font-weight: 700; color: rgb(20, 83, 45);">8 partner hotels</span></div><ul style="margin: 0px; padding: 0px; list-style: none; font-size: 15px; font-weight: 600; color: rgb(20, 83, 45);"><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Holiday Inn Parque Fundidora</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Crowne Plaza</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Antaris Cintermex</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Holiday Inn Express Fundidora</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">TRU by Hilton Fundidora</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Fiesta Inn Fundidora</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">One &amp; Fiesta Inn Tecnológico</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">SAFI Centro, Valle &amp; Metropolitan</li></ul></div><div style="background: rgb(255, 255, 255); border-radius: 12px; padding: 28px; box-shadow: rgba(20, 83, 45, 0.08) 0px 10px 30px; display: flex; flex-direction: column; gap: 14px;"><div style="display: flex; flex-direction: column; gap: 6px; padding-bottom: 4px; border-bottom: 3px solid rgb(95, 211, 138);"><h3 style="margin: 0px; font-size: 22px; font-weight: 800; text-transform: uppercase; color: rgb(20, 83, 45);">Mexico City</h3><span style="font-size: 14px; font-weight: 700; color: rgb(20, 83, 45);">11 partner hotels</span></div><ul style="margin: 0px; padding: 0px; list-style: none; font-size: 15px; font-weight: 600; color: rgb(20, 83, 45);"><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Fiesta Americana Toreo</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Fiesta Americana Reforma</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Fiesta Inn Naucalpan</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Fiesta Inn Insurgentes Viaducto</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Grand Fiesta Americana Chapultepec</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Novotel Mexico Toreo</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Courtyard Mexico Toreo</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Holiday Inn Express Toreo</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Presidente InterContinental Polanco</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Hyatt Regency Mexico</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Alteza Polanco</li></ul></div><div style="background: rgb(255, 255, 255); border-radius: 12px; padding: 28px; box-shadow: rgba(20, 83, 45, 0.08) 0px 10px 30px; display: flex; flex-direction: column; gap: 14px;"><div style="display: flex; flex-direction: column; gap: 6px; padding-bottom: 4px; border-bottom: 3px solid rgb(95, 211, 138);"><h3 style="margin: 0px; font-size: 22px; font-weight: 800; text-transform: uppercase; color: rgb(20, 83, 45);">Guadalajara</h3><span style="font-size: 14px; font-weight: 700; color: rgb(20, 83, 45);">11 partner hotels</span></div><ul style="margin: 0px; padding: 0px; list-style: none; font-size: 15px; font-weight: 600; color: rgb(20, 83, 45);"><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Barceló Guadalajara</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">The Westin Guadalajara</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Guadalajara Plaza Expo</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Ibis Guadalajara Expo</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">City Express Plus Guadalajara Expo</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Fiesta Inn &amp; One Guadalajara Expo</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Fiesta Americana Guadalajara</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Voco Guadalajara Expo</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Hampton by Hilton Guadalajara Expo</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">RIU Guadalajara Plaza</li><li style="padding: 10px 0px; border-bottom: 1px solid rgba(20, 83, 45, 0.12);">Indigo Guadalajara Expo</li></ul></div></div></div></section><section style="max-width: 1240px; margin: 0px auto; padding: 88px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px 48px;"><div style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 12px;"><p style="margin: 0px; display: flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 700; letter-spacing: 2px; color: rgb(20, 83, 45);"><span style="width: 28px; height: 3px; background: rgb(95, 211, 138);"></span>ORGANIZING AN EVENT?</p><h2 style="margin: 0px; font-size: 36px; line-height: 1.1; font-weight: 800; text-transform: uppercase; color: rgb(20, 83, 45);">Put our technology to work for your event<span style="color: rgb(95, 211, 138);">.</span></h2></div><div style="display: flex; flex-wrap: wrap; gap: 14px;"><a href="index-en.html#contacto" style="background: rgb(95, 211, 138); color: rgb(20, 83, 45); padding: 16px 24px; border-radius: 6px; font-size: 14px; font-weight: 800; letter-spacing: 1px;">CONTACT →</a><a href="Servicios-en.html" style="border: 2px solid rgb(20, 83, 45); color: rgb(20, 83, 45); padding: 14px 22px; border-radius: 6px; font-size: 14px; font-weight: 800; letter-spacing: 1px;">SEE SERVICES</a></div></section><footer style="background: rgb(20, 83, 45); color: rgb(255, 255, 255); font-size: 14px;"><div style="max-width: 1240px; margin: 0px auto; padding: 48px 24px 28px; display: flex; flex-direction: column; gap: 28px;"><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px;"><div class="gci-foot-contact" style="display: flex; flex-direction: column; gap: 10px;"><span style="display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 14px; letter-spacing: 1px; color: rgb(255, 255, 255);"><img src="img/3faac63051dda5e754458defc0776256.png" alt="GCI" style="height: 34px; width: auto; display: block;">GRUPOS Y CONVENCIONES INTERNACIONALES</span><span style="display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px;"><a href="mailto:reservaciones@gci-mexico.com" style="color: rgb(95, 211, 138); font-weight: 700;">reservaciones@gci-mexico.com</a><a href="tel:+528120106299" style="color: rgb(255, 255, 255); font-weight: 700;">81-2010-6299</a><a href="tel:+528183696821" style="color: rgb(255, 255, 255);">Office: (81) 8369-6821</a></span></div><nav aria-label="Footer" style="display: flex; flex-wrap: wrap; gap: 12px 24px; font-weight: 600;"><a href="index-en.html#inicio" style="color: rgb(255, 255, 255);">Home</a><a href="Servicios-en.html" style="color: rgb(255, 255, 255);">Services</a><a href="#top" style="color: rgb(255, 255, 255);">Reservations</a><a href="Nosotros-en.html#nosotros" style="color: rgb(255, 255, 255);">About us</a><a href="Nosotros-en.html#antecedentes" style="color: rgb(255, 255, 255);">Experience</a><a href="index-en.html#contacto" style="color: rgb(255, 255, 255);">Contact</a></nav></div><div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding-top: 20px; border-top: 1px solid rgba(255, 255, 255, 0.25); font-size: 13px;"><span>© 2026 GCI. All rights reserved.</span><span style="display: flex; flex-wrap: wrap; gap: 20px;"><a href="Legal-en.html#aviso" style="color: rgb(255, 255, 255);">Privacy notice</a><a href="Legal-en.html#terminos" style="color: rgb(255, 255, 255);">Terms and conditions of use</a><a href="Legal-en.html#faq" style="color: rgb(255, 255, 255);">FAQ</a><a href="index-en.html#contacto" style="color: rgb(255, 255, 255);">Contact</a></span></div></div></footer><a class="mbar2" href="index-en.html#inicio" style="position: fixed; left: 16px; right: 16px; bottom: 14px; z-index: 30; justify-content: center; align-items: center; gap: 8px; background: rgb(20, 83, 45); color: rgb(255, 255, 255); padding: 15px; border-radius: 30px; font-size: 16px; font-weight: 800; box-shadow: rgba(0, 0, 0, 0.25) 0px 10px 30px;">Book a hotel</a></div>
+
+<div class="bg-gci-night text-xs text-white">
+  <div class="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-4 px-6 py-2">
+    <span class="flex items-center gap-[18px]">
+      <a href="tel:+528120106299" class="flex items-center gap-1.5"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 text-gci-mint"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>81-2010-6299</a>
+      <a href="https://wa.me/528120106299" class="flex items-center gap-1.5"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 text-gci-mint"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>WhatsApp</a>
+    </span>
+    <span class="flex items-center gap-[18px]">
+      <a href="Tecnologia-en.html" class="flex items-center gap-1.5 font-semibold underline underline-offset-2"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 text-gci-mint"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>Organizing an event?</a>
+<span class="flex items-center gap-1.5 text-white">
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 "><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+  <a href="Tecnologia.html" class="font-normal">ES</a>
+  <span aria-hidden="true">|</span>
+  <a href="Tecnologia-en.html" class="font-extrabold" aria-current="page">EN</a>
+</span>    </span>
+  </div>
+</div>
+
+<header class="sticky top-0 z-20 border-b border-line bg-white" x-data="{ abierto: false }" @keydown.escape.window="abierto = false">
+  <div class="mx-auto flex max-w-[1200px] items-center justify-between gap-5 px-6 py-3.5">
+    <a href="index-en.html#inicio" aria-label="GCI home" class="flex shrink-0 items-center gap-3">
+      <img src="img/195051bac01cb7d8f16f5f33df9aa1ed.png" alt="GCI" class="block h-[46px] w-auto">
+    </a>
+    <nav class="hidden items-center gap-5 whitespace-nowrap font-display text-sm font-medium text-ink lg:flex xl:gap-7" aria-label="Main">
+<div class="relative" x-data="{ sub: false }" @keydown.escape="sub = false" @click.outside="sub = false">
+  <button type="button" class="flex items-center gap-1 hover:text-gci-700" aria-haspopup="true" :aria-expanded="sub" @click="sub = !sub">
+    Events<span class="transition-transform" :class="sub && 'rotate-180'"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 "><path d="m6 9 6 6 6-6"/></svg></span>
+  </button>
+  <div x-show="sub" x-cloak x-transition.opacity class="absolute top-full left-0 z-30 pt-3">
+    <div class="flex w-80 flex-col rounded-[14px] border border-line bg-white p-2 shadow-card">
+      <a href="Reservar-en.html" class="flex flex-col rounded-[10px] px-3 py-2.5 hover:bg-gci-25"><span class="font-semibold text-ink">AHR Expo Mexico 2027</span><span class="text-[13px] font-normal text-ink-muted">Centro Banamex, Mexico City · Sep 21–23, 2027</span></a>
+      <a href="Rotaria-en.html" class="flex flex-col rounded-[10px] px-3 py-2.5 hover:bg-gci-25"><span class="font-semibold text-ink">Rotary District 4130 Conference</span><span class="text-[13px] font-normal text-ink-muted">Monterrey</span></a>
+      <a href="index-en.html#inicio" class="mt-1 border-t border-line px-3 pt-3 pb-2 text-[13px] font-semibold text-gci-700 underline underline-offset-4">See all events</a>
+    </div>
+  </div>
+</div>
+<a href="index-en.html#hoteles">Hotels</a>
+<a href="index-en.html#como-reservar">How to book</a>
+<a href="Servicios-en.html">Services</a>
+<a href="Nosotros-en.html">About us</a>
+<a href="index-en.html#contacto">Contact</a>    </nav>
+    <div class="flex items-center gap-[18px]">
+      <a href="index-en.html#inicio" class="btn btn-sm">Book</a>
+      <button type="button" class="flex size-11 items-center justify-center rounded-[10px] border border-line bg-white text-ink lg:hidden"
+              :aria-expanded="abierto" aria-controls="menu-movil" aria-label="Menu" @click="abierto = !abierto">
+        <span x-show="!abierto"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 "><path d="M3 6h18M3 12h18M3 18h18"/></svg></span>
+        <span x-show="abierto" x-cloak><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 "><path d="M18 6 6 18M6 6l12 12"/></svg></span>
+      </button>
+    </div>
+  </div>
+  <div id="menu-movil" x-show="abierto" x-cloak @click="$event.target.closest('a') && (abierto = false)"
+       class="flex flex-col border-t border-line bg-white px-6 pt-1 pb-5 lg:hidden">
+    <nav class="flex flex-col text-[17px] font-semibold text-ink [&>a]:border-b [&>a]:border-line [&>a]:py-3.5" aria-label="Mobile menu">
+<div x-data="{ sub: false }" class="border-b border-line">
+  <button type="button" class="flex w-full items-center justify-between py-3.5 text-left font-semibold" :aria-expanded="sub" @click="sub = !sub">
+    Events<span class="transition-transform" :class="sub && 'rotate-180'"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 "><path d="m6 9 6 6 6-6"/></svg></span>
+  </button>
+  <div x-show="sub" x-cloak class="flex flex-col gap-1 pb-3 pl-3 text-[15px]">
+    <a href="Reservar-en.html" class="flex flex-col py-2"><span>AHR Expo Mexico 2027</span><span class="text-[13px] font-normal text-ink-muted">Centro Banamex, Mexico City · Sep 21–23, 2027</span></a>
+    <a href="Rotaria-en.html" class="flex flex-col py-2"><span>Rotary District 4130 Conference</span><span class="text-[13px] font-normal text-ink-muted">Monterrey</span></a>
+    <a href="index-en.html#inicio" class="py-2 text-gci-700 underline">See all events</a>
+  </div>
+</div>
+<a href="index-en.html#hoteles">Hotels</a>
+<a href="index-en.html#como-reservar">How to book</a>
+<a href="Servicios-en.html">Services</a>
+<a href="Nosotros-en.html">About us</a>
+<a href="index-en.html#contacto">Contact</a>    </nav>
+    <a href="Tecnologia-en.html" class="py-3.5 font-display font-semibold text-ink underline">Organizing an event?</a>
+  </div>
+</header>
+
+<main id="top" class="block w-full bg-white font-sans text-ink-soft">
+<div class="font-sans text-ink-soft">
+<section class="tec-bg text-white">
+  <div class="max-w-[1240px] my-0 mx-auto py-24 px-6 flex flex-col gap-5 max-[760px]:py-14! max-[760px]:px-5!">
+    <p class="eyebrow m-0 text-white"><span class="h-[3px] w-7 bg-white"></span>Technology</p>
+    <h1 class="m-0 max-w-[860px] font-display text-4xl leading-[1.08] font-bold tracking-[-1px] lg:text-[54px]">Fast, easy and secure reservations</h1>
+    <p class="m-0 max-w-[640px] text-lg leading-relaxed text-canvas">Our technology at your service: fast, easy and efficient.</p>
+  </div>
+</section>
+<section class="max-w-[1240px] my-0 mx-auto pt-18 px-6 pb-14 flex flex-col gap-12 max-[760px]:py-14! max-[760px]:px-5!">
+  <p class="m-0 font-display text-lg leading-[1.6] text-ink font-medium max-w-[980px] lg:text-xl">Over the years, and based on our experience, we developed a reservation system along with standards and procedures that let us serve organizers and visitors practically, efficiently and effectively anywhere in the country.</p>
+  <div class="grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-5">
+    <div class="rounded-2xl border border-line-soft bg-white p-5 shadow-step lg:p-6">
+      <div class="font-display text-4xl leading-none font-bold text-gci-950 lg:text-[44px]">24/7</div>
+      <div class="mt-2 text-sm text-ink-soft">Online booking</div>
+    </div>
+    <div class="rounded-2xl border border-line-soft bg-white p-5 shadow-step lg:p-6">
+      <div class="font-display text-4xl leading-none font-bold text-gci-950 lg:text-[44px]">Mon–Fri</div>
+      <div class="mt-2 text-sm text-ink-soft">Phone support, 9 am to 6 pm</div>
+    </div>
+    <div class="rounded-2xl border border-line-soft bg-white p-5 shadow-step lg:p-6">
+      <div class="font-display text-4xl leading-none font-bold text-gci-950 lg:text-[44px]">24 h</div>
+      <div class="mt-2 text-sm text-ink-soft">Email confirmation</div>
+    </div>
+    <div class="rounded-2xl border border-line-soft bg-white p-5 shadow-step lg:p-6">
+      <div class="font-display text-4xl leading-none font-bold text-gci-950 lg:text-[44px]">7</div>
+      <div class="mt-2 text-sm text-ink-soft">Key reports for your event</div>
+    </div>
+  </div>
+</section>
+<section class="bg-subtle" id="t1">
+  <div class="max-w-[1240px] my-0 mx-auto py-22 px-6 flex flex-wrap items-center gap-y-12 gap-x-18 max-[760px]:py-14! max-[760px]:px-5!">
+    <div class="flex-[1_1_480px] flex flex-col gap-3.5">
+      <p class="m-0 font-display text-[40px] leading-none font-bold text-gci-500">01</p>
+      <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">Online booking</h2>
+      <p class="m-0 text-[17px] leading-[1.7] text-ink-soft-soft">We set up an online reservation platform that integrates with your event's official website. It shows all the hotel options we agreed to offer your attendees, with their features, services, location and rates.</p>
+      <p class="m-0 text-[17px] leading-[1.7] text-ink-soft-soft">That way your visitors book from their computer or phone, right on the event website, with the information they need to choose the hotel that suits them best.</p>
+    </div>
+    <div class="flex-[1_1_420px] bg-white rounded-2xl border border-line overflow-hidden shadow-card">
+      <div class="flex items-center gap-1.5 py-3 px-3.5 bg-subtle border-b border-line"><span class="w-2.5 h-2.5 rounded-full bg-field"></span><span class="w-2.5 h-2.5 rounded-full bg-field"></span><span class="w-2.5 h-2.5 rounded-full bg-field"></span><span class="ml-2.5 flex-1 bg-white rounded-full border border-line text-xs text-ink-muted py-1 px-3">GCI reservation site</span></div>
+      <div class="p-5 flex flex-col gap-2.5">
+        <p class="mt-0 mx-0 mb-1 text-[13px] font-semibold text-ink font-display">Official event hotels</p>
+        <div class="flex items-center justify-between gap-3 p-3.5 border border-line rounded-[10px]">
+          <div class="flex items-center gap-3"><span class="w-11 h-11 rounded-[10px] bg-gci-50 shrink-0"></span>
+            <div>
+              <div class="text-sm font-semibold text-ink font-display">Headquarters hotel</div>
+              <div class="text-xs text-ink-muted">Next to the venue · Preferential rate</div>
+            </div>
+          </div><span class="btn btn-sm px-3.5 py-2 text-xs">Book</span></div>
+        <div class="flex items-center justify-between gap-3 p-3.5 border border-line rounded-[10px]">
+          <div class="flex items-center gap-3"><span class="w-11 h-11 rounded-[10px] bg-gci-50 shrink-0"></span>
+            <div>
+              <div class="text-sm font-semibold text-ink font-display">Hotel option 2</div>
+              <div class="text-xs text-ink-muted">5 min from the venue · Breakfast included</div>
+            </div>
+          </div><span class="btn btn-sm px-3.5 py-2 text-xs">Book</span></div>
+        <div class="flex items-center justify-between gap-3 p-3.5 border border-line rounded-[10px]">
+          <div class="flex items-center gap-3"><span class="w-11 h-11 rounded-[10px] bg-gci-50 shrink-0"></span>
+            <div>
+              <div class="text-sm font-semibold text-ink font-display">Hotel option 3</div>
+              <div class="text-xs text-ink-muted">Downtown · Shuttle to the event</div>
+            </div>
+          </div><span class="btn btn-sm px-3.5 py-2 text-xs">Book</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="bg-white" id="t2">
+  <div class="max-w-[1240px] my-0 mx-auto py-22 px-6 flex flex-wrap items-center gap-y-12 gap-x-18 max-[760px]:py-14! max-[760px]:px-5!">
+    <div class="flex-[1_1_420px] bg-gci-50 border border-line-soft text-ink rounded-2xl p-9 flex flex-col gap-5 max-[760px]:p-6!"><svg width="48" height="48" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z" fill="none" stroke="currentColor" class="text-gci-700" stroke-width="1.8" stroke-linejoin="round"/></svg>
+      <div>
+        <div class="text-[13px] font-semibold text-ink-muted font-display">Reservations · Daniel Vázquez</div>
+        <div class="font-display text-4xl font-bold text-gci-700 lg:text-[44px]"><a class="text-gci-700" href="tel:+528120106299">81-2010-6299</a></div><a class="inline-block mt-1 text-[17px] font-semibold text-gci-950 underline underline-offset-4 wrap-anywhere" href="mailto:reservaciones@gci-mexico.com">reservaciones@gci-mexico.com</a>
+        <div class="mt-3.5 text-[13px] font-semibold text-ink-muted font-display">Secondary line (office)</div><a class="font-display text-2xl font-semibold text-ink" href="tel:+528183696821">(81) 8369-6821</a></div>
+      <div class="grid grid-cols-[minmax(0px,1fr)] gap-4 border-t border-t-line pt-5">
+        <div>
+          <div class="font-display text-4xl font-bold leading-none text-gci-950">Mon–Fri</div>
+          <div class="mt-1 text-sm text-ink-soft">9 am to 6 pm</div>
+        </div>
+      </div>
+    </div>
+    <div class="flex-[1_1_480px] flex flex-col gap-3.5">
+      <p class="m-0 font-display text-[40px] leading-none font-bold text-gci-500">02</p>
+      <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">Booking by phone</h2>
+      <p class="m-0 text-[17px] leading-[1.7] text-ink-soft-soft">If a visitor prefers that we make the reservation, they can call our call center on our reservations line. Our agents assist them Monday to Friday, 9 a.m. to 6 p.m.</p>
+    </div>
+  </div>
+</section>
+<section class="bg-subtle" id="t3">
+  <div class="max-w-[1240px] my-0 mx-auto py-22 px-6 flex flex-wrap items-center gap-y-12 gap-x-18 max-[760px]:py-14! max-[760px]:px-5!">
+    <div class="flex-[1_1_480px] flex flex-col gap-3.5">
+      <p class="m-0 font-display text-[40px] leading-none font-bold text-gci-500">03</p>
+      <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">Reservation confirmation</h2>
+      <p class="m-0 text-[17px] leading-[1.7] text-ink-soft-soft">Every reservation we process, online or through the call center, is confirmed by email within 24 hours.</p>
+      <p class="m-0 text-[17px] leading-[1.7] text-ink-soft-soft">The email includes the hotel confirmation number, cancellation policies, reservation details and useful information so your visitors can prepare for their trip.</p>
+    </div>
+    <div class="flex-[1_1_420px] bg-white rounded-2xl border border-line p-7 shadow-card flex flex-col gap-1.5">
+      <div class="flex items-center gap-3 mb-3">
+        <img class="h-7.5 w-auto block" src="img/195051bac01cb7d8f16f5f33df9aa1ed.png" alt="GCI">
+        <div>
+          <div class="text-xs text-ink-muted">From: GCI Reservations</div>
+          <div class="text-base font-semibold text-ink font-display">Your reservation is confirmed</div>
+        </div>
+      </div>
+      <div class="flex justify-between gap-3 py-2.5 px-0 border-t border-t-line text-sm"><span class="text-ink-soft">Hotel confirmation number</span><strong class="text-ink">••••••</strong></div>
+      <div class="flex justify-between gap-3 py-2.5 px-0 border-t border-t-line text-sm"><span class="text-ink-soft">Hotel</span><strong class="text-ink">Event headquarters hotel</strong></div>
+      <div class="flex justify-between gap-3 py-2.5 px-0 border-t border-t-line text-sm"><span class="text-ink-soft">Check-in · Check-out</span><strong class="text-ink">Your travel dates</strong></div>
+      <div class="flex justify-between gap-3 py-2.5 px-0 border-t border-t-line text-sm"><span class="text-ink-soft">Cancellation policy</span><strong class="text-ink">Included</strong></div>
+      <div class="flex justify-between gap-3 py-2.5 px-0 border-t border-t-line text-sm"><span class="text-ink-soft">Travel information</span><strong class="text-ink">Included</strong></div>
+    </div>
+  </div>
+</section>
+<section class="bg-gci-50 text-ink" id="t4">
+  <div class="max-w-[1240px] my-0 mx-auto py-24 px-6 flex flex-col gap-10 max-[760px]:py-14! max-[760px]:px-5!">
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] gap-y-6 gap-x-16 items-end">
+      <div class="flex flex-col gap-3.5">
+        <p class="m-0 font-display text-[40px] leading-none font-bold text-gci-500">04</p>
+        <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">Statistics processing</h2>
+      </div>
+      <p class="m-0 text-[17px] leading-[1.7] text-ink-soft">The information our operation generates is very useful to our clients. Here are some examples of the data and statistics we process for your event:</p>
+    </div>
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(270px,1fr))] gap-4">
+      <div class="bg-white border border-line-soft rounded-2xl p-5 flex gap-3.5 shadow-step items-start"><span class="font-display text-xl font-bold text-gci-500 leading-[1.2]">01</span><span class="text-[15px] font-semibold leading-[1.4] text-ink">Exact number of out-of-town attendees</span></div>
+      <div class="bg-white border border-line-soft rounded-2xl p-5 flex gap-3.5 shadow-step items-start"><span class="font-display text-xl font-bold text-gci-500 leading-[1.2]">02</span><span class="text-[15px] font-semibold leading-[1.4] text-ink">Statement of booked rooms</span></div>
+      <div class="bg-white border border-line-soft rounded-2xl p-5 flex gap-3.5 shadow-step items-start"><span class="font-display text-xl font-bold text-gci-500 leading-[1.2]">03</span><span class="text-[15px] font-semibold leading-[1.4] text-ink">Which hotels your guests are staying at</span></div>
+      <div class="bg-white border border-line-soft rounded-2xl p-5 flex gap-3.5 shadow-step items-start"><span class="font-display text-xl font-bold text-gci-500 leading-[1.2]">04</span><span class="text-[15px] font-semibold leading-[1.4] text-ink">Reservations confirmed before the event</span></div>
+      <div class="bg-white border border-line-soft rounded-2xl p-5 flex gap-3.5 shadow-step items-start"><span class="font-display text-xl font-bold text-gci-500 leading-[1.2]">05</span><span class="text-[15px] font-semibold leading-[1.4] text-ink">Where most of your guests come from</span></div>
+      <div class="bg-white border border-line-soft rounded-2xl p-5 flex gap-3.5 shadow-step items-start"><span class="font-display text-xl font-bold text-gci-500 leading-[1.2]">06</span><span class="text-[15px] font-semibold leading-[1.4] text-ink">Complimentary benefits generated by our office</span></div>
+      <div class="bg-white border border-line-soft rounded-2xl p-5 flex gap-3.5 shadow-step items-start"><span class="font-display text-xl font-bold text-gci-500 leading-[1.2]">07</span><span class="text-[15px] font-semibold leading-[1.4] text-ink">Economic impact on the city's hotel industry</span></div>
+      <div class="bg-gci-950 rounded-2xl p-5 text-white flex flex-col justify-center gap-1.5"><span class="text-[13px] font-semibold text-gci-50/80 font-display">Available 24/7</span><span class="text-[15px] font-semibold leading-[1.4]">Real-time reports before, during and after the event</span></div>
+    </div>
+  </div>
+</section>
+<section class="bg-subtle" id="convenios">
+  <div class="max-w-[1240px] my-0 mx-auto py-22 px-6 max-[760px]:py-14! max-[760px]:px-5!">
+    <p class="eyebrow mt-0 mx-0 mb-3 justify-center"><span class="h-[3px] w-7 bg-gci-500"></span>Partner hotels</p>
+    <h2 class="mt-0 mx-0 mb-4 text-center text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">Our main hotel agreements</h2>
+    <p class="mt-0 mx-auto mb-12 max-w-[720px] text-[17px] leading-[1.6] text-center text-ink-soft">These are the main hotels we have current agreements with in Monterrey, Mexico City and Guadalajara.</p>
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(min(320px,100%),1fr))] gap-6 items-start">
+      <div class="bg-white rounded-2xl border border-line-soft p-7 shadow-card flex flex-col gap-3.5">
+        <div class="flex flex-col gap-1.5 pb-1 border-b-[3px] border-b-gci-500">
+          <h3 class="m-0 text-xl font-semibold text-ink font-display lg:text-[22px]">Monterrey</h3><span class="text-sm font-semibold text-gci-700">8 partner hotels</span></div>
+        <ul class="m-0 p-0 list-none text-[15px] text-ink">
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Holiday Inn Parque Fundidora</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Crowne Plaza</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Antaris Cintermex</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Holiday Inn Express Fundidora</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">TRU by Hilton Fundidora</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Fiesta Inn Fundidora</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">One &amp; Fiesta Inn Tecnológico</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">SAFI Centro, Valle &amp; Metropolitan</li>
+        </ul>
+      </div>
+      <div class="bg-white rounded-2xl border border-line-soft p-7 shadow-card flex flex-col gap-3.5">
+        <div class="flex flex-col gap-1.5 pb-1 border-b-[3px] border-b-gci-500">
+          <h3 class="m-0 text-xl font-semibold text-ink font-display lg:text-[22px]">Mexico City</h3><span class="text-sm font-semibold text-gci-700">11 partner hotels</span></div>
+        <ul class="m-0 p-0 list-none text-[15px] text-ink">
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Fiesta Americana Toreo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Fiesta Americana Reforma</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Fiesta Inn Naucalpan</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Fiesta Inn Insurgentes Viaducto</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Grand Fiesta Americana Chapultepec</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Novotel Mexico Toreo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Courtyard Mexico Toreo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Holiday Inn Express Toreo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Presidente InterContinental Polanco</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Hyatt Regency Mexico</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Alteza Polanco</li>
+        </ul>
+      </div>
+      <div class="bg-white rounded-2xl border border-line-soft p-7 shadow-card flex flex-col gap-3.5">
+        <div class="flex flex-col gap-1.5 pb-1 border-b-[3px] border-b-gci-500">
+          <h3 class="m-0 text-xl font-semibold text-ink font-display lg:text-[22px]">Guadalajara</h3><span class="text-sm font-semibold text-gci-700">11 partner hotels</span></div>
+        <ul class="m-0 p-0 list-none text-[15px] text-ink">
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Barceló Guadalajara</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">The Westin Guadalajara</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Guadalajara Plaza Expo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Ibis Guadalajara Expo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">City Express Plus Guadalajara Expo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Fiesta Inn &amp; One Guadalajara Expo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Fiesta Americana Guadalajara</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Voco Guadalajara Expo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Hampton by Hilton Guadalajara Expo</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">RIU Guadalajara Plaza</li>
+          <li class="py-2.5 px-0 border-b border-b-line-soft">Indigo Guadalajara Expo</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="max-w-[1240px] my-0 mx-auto py-22 px-6 flex flex-wrap items-center justify-between gap-y-6 gap-x-12 max-[760px]:py-14! max-[760px]:px-5!">
+  <div class="flex-[1_1_520px] flex flex-col gap-3">
+    <p class="eyebrow m-0"><span class="h-[3px] w-7 bg-gci-500"></span>Organizing an event?</p>
+    <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">Put our technology to work for your event</h2>
+  </div>
+  <div class="flex flex-wrap gap-3.5"><a class="btn" href="index-en.html#contacto">Contact →</a><a class="btn-outline" href="Servicios-en.html">See services</a></div>
+</section>
+</div>
+</main>
+
+<footer class="bg-gci-night pb-[72px] text-field lg:pb-0">
+  <div class="mx-auto flex max-w-[1200px] flex-col gap-9 px-6 pt-14 pb-7">
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))] gap-8 text-sm">
+      <div class="flex flex-col gap-3">
+        <img src="img/3faac63051dda5e754458defc0776256.png" alt="GCI" class="block h-10 w-auto self-start">
+        <p class="leading-relaxed">Housing for congresses, conventions and trade shows in Mexico for more than 34 years.</p>
+      </div>
+      <div class="flex flex-col gap-2.5">
+        <strong class="font-display font-semibold text-white">Book</strong>
+        <a href="index-en.html#inicio" class="hover:text-white">Events</a>
+        <a href="index-en.html#hoteles" class="hover:text-white">Hotels</a>
+        <a href="index-en.html#como-reservar" class="hover:text-white">How to book</a>
+        <a href="index-en.html#garantia" class="hover:text-white">GCI Service Guarantee</a>
+      </div>
+      <div class="flex flex-col gap-2.5">
+        <strong class="font-display font-semibold text-white">GCI</strong>
+        <a href="Nosotros-en.html" class="hover:text-white">About us</a>
+        <a href="Servicios-en.html" class="hover:text-white">For organizers</a>
+        <a href="Tecnologia-en.html" class="hover:text-white">Technology</a>
+        <a href="Legal-en.html#faq" class="hover:text-white">FAQ</a>
+      </div>
+      <div class="flex flex-col gap-2.5">
+        <strong class="font-display font-semibold text-white">Contact</strong>
+        <a href="tel:+528120106299" class="hover:text-white">81-2010-6299</a>
+        <a href="https://wa.me/528120106299" class="hover:text-white">WhatsApp</a>
+        <a href="mailto:reservaciones@gci-mexico.com" class="hover:text-white">reservaciones@gci-mexico.com</a>
+        <a href="tel:+528183696821" class="hover:text-white">Office: (81) 8369-6821</a>
+      </div>
+    </div>
+    <div class="flex flex-wrap justify-between gap-3.5 border-t border-white/15 pt-5 text-[13px]">
+      <span>© 2026 GCI. All rights reserved.</span>
+      <span class="flex flex-wrap items-center gap-5">
+        <a href="Legal-en.html#aviso" class="hover:text-white">Privacy notice</a>
+        <a href="Legal-en.html#terminos" class="hover:text-white">Terms and conditions of use</a>
+<span class="flex items-center gap-1.5 text-white">
+  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 "><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+  <a href="Tecnologia.html" class="font-normal">ES</a>
+  <span aria-hidden="true">|</span>
+  <a href="Tecnologia-en.html" class="font-extrabold" aria-current="page">EN</a>
+</span>      </span>
+    </div>
+  </div>
+</footer>
+
+<a href="index-en.html#inicio" x-data="barraMovil" :class="oculto && 'translate-y-[120%] opacity-0 pointer-events-none'"
+   class="fixed inset-x-4 bottom-3.5 z-30 flex items-center justify-center gap-2 rounded-full bg-gci-700 p-[15px] font-display text-base font-semibold text-white shadow-float transition duration-200 lg:hidden">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="shrink-0 "><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></svg>Book a hotel
+</a>
 </body>
 </html>

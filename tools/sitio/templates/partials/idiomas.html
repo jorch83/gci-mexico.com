@@ -1,0 +1,7 @@
+{% from 'partials/iconos.html' import icono %}
+<span class="flex items-center gap-1.5 text-white">
+  {{ icono('globo', 14) }}
+  <a href="{{ url_es }}" class="{{ 'font-extrabold' if t.lang == 'es' else 'font-normal' }}"{% if t.lang == 'es' %} aria-current="page"{% endif %}>ES</a>
+  <span aria-hidden="true">|</span>
+  <a href="{{ url_en }}" class="{{ 'font-extrabold' if t.lang == 'en' else 'font-normal' }}"{% if t.lang == 'en' %} aria-current="page"{% endif %}>EN</a>
+</span>

@@ -1,0 +1,227 @@
+{% extends 'layout.html' %}
+{% from 'partials/iconos.html' import icono %}
+{% from 'partials/macros.html' import aviso_enviado %}
+
+{% macro ayuda() %}
+{# Pie del buscador: garantía y teléfono #}
+<div class="flex flex-wrap justify-between gap-x-6 gap-y-2 border-t border-line pt-3.5 text-[13px]">
+  <span class="flex items-center gap-2 font-bold text-gci-950">{{ icono('escudo', 16) }}{{ t.garantia_corta }}</span>
+  <span>{{ t.prefieres }} <a href="{{ t.tel_href }}" class="font-bold underline">{{ t.tel }}</a> · <a href="{{ t.wa_href }}" class="font-bold underline">{{ t.wa }}</a></span>
+</div>
+{% endmacro %}
+
+{% block contenido %}
+
+{# ============ Portada ============ #}
+<section id="inicio" class="bg-hero text-white">
+  <div class="mx-auto flex max-w-[1200px] flex-col items-center gap-[18px] px-5 pt-12 pb-[150px] text-center lg:px-6 lg:pt-20 lg:pb-[190px]">
+    <span class="inline-flex items-center gap-2 rounded-full border border-white/35 bg-white/8 px-3.5 py-[7px] font-display text-[13px] font-medium">{{ icono('pin', 14, 'text-gci-mint') }}{{ t.hero_eyebrow }}</span>
+    <h1 class="max-w-[820px] font-display text-4xl leading-[1.08] font-bold tracking-[-1px] lg:text-[54px]">{{ t.hero_h1 }} <span class="text-gci-mint">{{ t.hero_h1_marca }}</span></h1>
+    <p class="max-w-[620px] text-lg leading-relaxed text-canvas">{{ t.hero_p }}</p>
+  </div>
+</section>
+
+{# ============ Buscador (asistente / organizador) ============ #}
+<div id="buscador" class="relative z-[5] mx-auto -mt-[130px] max-w-[1200px] px-6 lg:-mt-[150px]">
+  <span id="cotizar" class="absolute -top-24"></span>
+  <div class="flex flex-col gap-4 rounded-[18px] bg-white px-6 py-[22px] shadow-search"
+       x-data="buscador({ ahr2027: '{{ t.url_reservar }}', rotaria: '{{ t.url_rotaria }}' })">
+    <div role="tablist" class="flex flex-wrap gap-2">
+      <button type="button" role="tab" class="pill px-[18px] py-2.5" :aria-selected="$store.buscador.tab === 'ev'" @click="$store.buscador.tab = 'ev'">{{ icono('boleto', 16) }}{{ t.tab_asistente }}</button>
+      <button type="button" role="tab" class="pill px-[18px] py-2.5" :aria-selected="$store.buscador.tab !== 'ev'" @click="$store.buscador.tab = 'org'">{{ icono('maletin', 16) }}{{ t.tab_organizador }}</button>
+    </div>
+
+    {# Asistente #}
+    <div x-show="$store.buscador.tab === 'ev'" class="flex flex-col gap-4">
+      <div class="grid grid-cols-2 items-end gap-3 lg:grid-cols-[2fr_1fr_1fr_1.3fr_auto] [&>*:first-child]:col-span-2 [&>*:last-child]:col-span-2 lg:[&>*]:col-span-1!">
+        <label class="label"><span>{{ t.f_evento }}</span>
+          <select class="field" aria-label="{{ t.f_evento }}" x-model="evento">
+            <option value="">{{ t.f_evento_ph }}</option>
+            <option value="ahr2027">{{ t.ev_ahr }}</option>
+            <option value="rotaria">{{ t.ev_rotaria }}</option>
+          </select>
+        </label>
+        <label class="label"><span>{{ t.f_llegada }}</span><input class="field" type="date"></label>
+        <label class="label"><span>{{ t.f_salida }}</span><input class="field" type="date"></label>
+        <label class="label"><span>{{ t.f_personas }}</span>
+          <select class="field">{% for p in t.personas %}<option>{{ p }}</option>{% endfor %}</select>
+        </label>
+        <a href="#hoteles" :href="destino" class="btn">{{ t.buscar }}</a>
+      </div>
+      <div class="flex flex-wrap items-center gap-2 text-[13px]">
+        <strong class="font-display font-semibold text-ink">{{ t.proximos }}</strong>
+        <a href="{{ t.url_reservar }}" class="inline-flex items-center gap-1.5 rounded-full bg-canvas px-3 py-[7px] text-xs text-ink hover:bg-line"><strong class="font-display font-semibold">{{ t.prox_ahr }}</strong><span class="text-ink-muted">{{ t.prox_ahr_det }}</span></a>
+        <a href="{{ t.url_rotaria }}" class="inline-flex items-center gap-1.5 rounded-full bg-canvas px-3 py-[7px] text-xs text-ink hover:bg-line"><strong class="font-display font-semibold">{{ t.prox_rot }}</strong><span class="text-ink-muted">{{ t.prox_rot_det }}</span></a>
+        <a href="#hoteles" class="inline-flex items-center gap-1 font-display font-semibold text-gci-950">{{ t.ver_todos }}{{ icono('flecha', 14) }}</a>
+      </div>
+    </div>
+
+    {# Organizador: solicitud de cotización #}
+    <form x-show="$store.buscador.tab === 'org'" x-cloak @submit.prevent="$store.buscador.tab = 'orgsent'"
+          class="grid grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))] items-end gap-3">
+      <label class="label"><span>{{ t.o_nombre }}</span><input class="field" type="text"></label>
+      <label class="label"><span>{{ t.o_empresa }}</span><input class="field" type="text"></label>
+      <label class="label"><span>{{ t.o_tel }}</span><input class="field" type="tel"></label>
+      <label class="label"><span>{{ t.o_correo }}</span><input class="field" type="email"></label>
+      <label class="label"><span>{{ t.o_evento }}</span><input class="field" type="text"></label>
+      <label class="label"><span>{{ t.o_fechas }}</span><input class="field" type="text"></label>
+      <label class="label"><span>{{ t.o_asistentes }}</span><input class="field" type="number" min="1"></label>
+      <button type="submit" class="btn whitespace-normal px-4 lg:col-span-2 lg:px-6">{{ t.o_enviar }}</button>
+    </form>
+    <div x-show="$store.buscador.tab === 'orgsent'" x-cloak>{{ aviso_enviado(t.o_ok, t.o_nota) }}</div>
+    <p x-show="$store.buscador.tab !== 'ev'" x-cloak class="text-[13px] text-ink-muted">{{ t.o_nota }}</p>
+
+    {{ ayuda() }}
+  </div>
+</div>
+
+{# ============ Hoteles con convenio ============ #}
+<section id="hoteles" class="pt-14 pb-14 lg:pt-24 lg:pb-[72px]" x-data="hoteles">
+  <div class="mx-auto flex max-w-[1200px] flex-col items-center gap-3.5 px-6 text-center">
+    <h2 class="h2">{{ t.hot_h2 }} <span class="text-gci-950">{{ t.hot_h2_marca }}</span><br>{{ t.hot_h2_fin }}</h2>
+    <p class="text-base">{{ t.hot_p }}</p>
+    <div class="mt-2.5 flex flex-wrap justify-center gap-2" role="tablist">
+      {% for c in ciudades %}
+      <button type="button" role="tab" class="pill" :aria-selected="ciudad === '{{ c.clave }}'" @click="elegir('{{ c.clave }}')">{{ t.ciudades[c.clave] }}</button>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="mx-auto mt-8 flex max-w-[1200px] items-center gap-3 px-6">
+    <button type="button" aria-label="{{ t.anterior }}" @click="mover(-1)" class="hidden size-11 shrink-0 items-center justify-center rounded-full border border-line bg-white text-ink shadow-[0_6px_16px_rgb(31_31_31/.08)] lg:flex">{{ icono('izq', 18) }}</button>
+    <div x-ref="track" class="no-scrollbar flex min-w-0 flex-1 snap-x snap-mandatory gap-[18px] overflow-x-auto scroll-smooth px-0.5 pt-1.5 pb-[18px]">
+      {% for c in ciudades %}{% for h in c.hoteles %}
+      <article x-show="ciudad === '{{ c.clave }}'"{% if c.clave != 'mty' %} x-cloak{% endif %} class="flex shrink-0 grow-0 basis-full snap-start flex-col overflow-hidden rounded-2xl border border-line-soft bg-white shadow-card lg:basis-[290px]">
+        <div class="relative">
+          <img src="{{ h.img }}" alt="{{ h.alt }}" loading="lazy" class="block h-[180px] w-full object-cover">
+          <span class="absolute right-3 bottom-3 rounded-[10px] bg-white px-2.5 py-1.5 text-center leading-[1.15] shadow-[0_4px_12px_rgb(0_0_0/.12)]">
+            <strong class="block font-display text-[15px] text-gci-950">{{ h.km }}</strong>
+            <span class="text-[10px] text-ink-muted">{{ t.aprox_de }} {{ c.recinto }}</span>
+          </span>
+        </div>
+        <div class="flex flex-1 flex-col gap-2 px-5 pt-[18px] pb-5">
+          <h3 class="font-display text-base font-semibold text-ink">{{ h.nombre }}</h3>
+          <p class="flex items-center gap-1.5 text-[13px] text-ink-muted">{{ icono('pin', 14, 'text-gci-950') }}{{ t.zonas.get(h.zona, h.zona) }}</p>
+          {% if c.evento == 'rotaria' %}<a href="{{ t.url_rotaria }}" class="btn-outline mt-auto self-start">{{ t.ver_tarifas }}</a>
+          {% elif c.evento == 'ahr2027' %}<a href="{{ t.url_reservar }}" class="btn-outline mt-auto self-start">{{ t.ver_tarifas }}</a>
+          {% else %}<a href="#contacto" class="btn-outline mt-auto self-start">{{ t.solicitar_tarifas }}</a>{% endif %}
+        </div>
+      </article>
+      {% endfor %}{% endfor %}
+    </div>
+    <button type="button" aria-label="{{ t.siguiente }}" @click="mover(1)" class="hidden size-11 shrink-0 items-center justify-center rounded-full border border-line bg-white text-ink shadow-[0_6px_16px_rgb(31_31_31/.08)] lg:flex">{{ icono('der', 18) }}</button>
+  </div>
+  <div class="mx-auto mt-[22px] max-w-[1200px] px-6 text-center">
+    <p class="mb-4 font-display text-xs font-semibold text-ink-muted">{{ t.cadenas_titulo }}</p>
+    <div class="flex flex-wrap justify-center gap-x-11 gap-y-[18px] border-t border-line pt-[18px] font-display text-[15px] font-semibold tracking-[0.3px] text-ink-muted">
+      {% for cadena in cadenas %}<span>{{ cadena }}</span>{% endfor %}
+    </div>
+  </div>
+</section>
+
+{# ============ Cómo reservar ============ #}
+<section id="como-reservar" class="bg-subtle">
+  <div class="mx-auto flex max-w-[1200px] flex-col gap-9 px-6 py-14 lg:pt-[88px] lg:pb-[72px]">
+    <h2 class="h2 text-center">{{ t.pasos_h2 }} <span class="text-gci-950">{{ t.pasos_h2_marca }}</span>{{ t.pasos_h2_fin }}</h2>
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(min(260px,100%),1fr))] gap-5">
+      {% for titulo, texto in t.pasos %}
+      <div class="relative flex flex-col gap-2.5 rounded-2xl border border-line-soft bg-white p-[26px] shadow-step">
+        <span class="absolute top-3.5 right-5 font-display text-[40px] leading-none font-bold text-gci-500">{{ loop.index }}</span>
+        <span class="flex size-[46px] items-center justify-center rounded-full bg-gci-mint/18 text-gci-950">{{ icono(['boleto','edificio','ok'][loop.index0], 20) }}</span>
+        <h3 class="mt-1.5 font-display text-lg font-semibold text-ink">{{ titulo }}</h3>
+        <p class="text-sm">{{ texto }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+{# ============ Garantía ============ #}
+<section id="garantia" class="bg-gci-50 text-ink">
+  <div class="mx-auto grid max-w-[1200px] items-center gap-10 px-6 py-14 lg:grid-cols-[1.4fr_1fr] lg:py-[88px]">
+    <div class="flex flex-col items-start gap-4">
+      <span class="eyebrow">{{ icono('escudo', 16) }}{{ t.gar_eyebrow }}</span>
+      <h2 class="font-display text-[28px] leading-[1.12] font-bold tracking-[-0.5px] lg:text-[44px]">{{ t.gar_h2 }}<br>{{ t.gar_h2_2 }} <span class="text-gci-700">{{ t.gar_h2_marca }}</span>{{ t.gar_h2_fin }}</h2>
+      <p class="text-[17px] text-ink-soft">{{ t.gar_p }}</p>
+      <a href="{{ t.url_servicios }}" class="btn btn-sm px-[22px] py-3">{{ t.gar_cta }}</a>
+    </div>
+    <div class="flex flex-col gap-2.5 rounded-2xl border border-line bg-white p-[26px]">
+      <span class="eyebrow">{{ icono('chip', 16) }}{{ t.tec_eyebrow }}</span>
+      <h3 class="font-display text-xl font-semibold">{{ t.tec_h3 }}</h3>
+      <p class="text-[15px] text-ink-soft">{{ t.tec_p }}</p>
+      <a href="{{ t.url_tecnologia }}" class="link-arrow mt-1 self-start">{{ t.tec_cta }}</a>
+    </div>
+  </div>
+</section>
+
+{# ============ Cifras ============ #}
+<section aria-label="{{ t.exp_aria }}" class="py-14 lg:py-20">
+  <div class="mx-auto flex max-w-[1200px] flex-col gap-9 px-6">
+    <h2 class="mx-auto max-w-[860px] text-center font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] text-ink lg:text-[46px]">{{ t.exp_h2 }} <span class="text-gci-950">{{ t.exp_h2_marca }}</span>{{ t.exp_h2_fin }}</h2>
+    <div class="grid gap-3 lg:grid-cols-3 lg:gap-5">
+      {% for cifra, texto in t.cifras %}
+      <div class="flex h-[170px] items-end overflow-hidden rounded-[18px] bg-cover bg-center p-3.5 lg:h-[360px] {{ ['bg-[url(../img/46145ea46b0bc429b4f9230b8bbe1006.jpg)]','bg-[url(../img/d67eaae1bd84de93e8563bfe1e4bce90.jpg)]','bg-[url(../img/531aee5d312fd0ff16e7ac5f1b1b151f.jpg)]'][loop.index0] }}">
+        <div class="w-full rounded-xl bg-white px-5 py-[18px]">
+          <strong class="block font-display text-4xl leading-none font-bold text-gci-950 lg:text-[52px]">{{ cifra }}</strong>
+          <span class="mt-1.5 block text-sm text-ink-soft lg:text-base">{{ texto }}</span>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    <p class="text-center font-display text-lg font-semibold text-ink-soft"><strong class="text-gci-950">{{ t.cifra_eventos }}</strong> {{ t.cifra_eventos_txt }} · <strong class="text-gci-950">{{ t.cifra_part }}</strong> {{ t.cifra_part_txt }}</p>
+  </div>
+</section>
+
+{# ============ Caso destacado y logos ============ #}
+<section id="experiencia" class="bg-subtle">
+  <div class="mx-auto flex max-w-[1200px] flex-col gap-8 px-6 py-14 lg:py-[88px]">
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(min(380px,100%),1fr))] overflow-hidden rounded-[20px] bg-white shadow-panel">
+      <div class="relative min-h-[320px]">
+        <img src="img/531aee5d312fd0ff16e7ac5f1b1b151f.jpg" alt="AHR Expo México" loading="lazy" class="absolute inset-0 size-full object-cover">
+        <span class="absolute top-4 left-4 rounded-full bg-gci-950 px-3 py-1.5 font-display text-xs font-semibold text-white">{{ t.caso_tag }}</span>
+      </div>
+      <div class="flex flex-col justify-center gap-[18px] p-6 lg:p-10">
+        <h2 class="font-display text-[28px] leading-[1.2] font-bold tracking-[-0.5px] text-ink lg:text-[32px]">{{ t.caso_h2 }} <span class="text-gci-950">{{ t.caso_h2_marca }}</span></h2>
+        <div class="flex flex-wrap gap-7">
+          {% for cifra, texto in t.caso_cifras %}
+          <div><strong class="block font-display text-[30px] leading-none font-bold text-gci-950">{{ cifra }}</strong><span class="text-[13px]">{{ texto }}</span></div>
+          {% endfor %}
+        </div>
+        <p class="flex items-start gap-2 text-sm">{{ icono('calendario', 16, 'text-gci-950 mt-0.5') }}{{ t.caso_prox }}</p>
+        <a href="{{ t.url_reservar }}" class="btn self-start">{{ t.caso_cta }}</a>
+      </div>
+    </div>
+    <p class="text-center font-display text-[13px] font-semibold text-ink-muted">{{ t.logos_titulo }}</p>
+    <div class="flex flex-wrap items-center justify-center gap-5 border-t border-line px-1 pt-6 pb-1 lg:flex-nowrap lg:justify-between">
+      {% for src, alt in logos %}
+      <img src="{{ src }}" alt="{{ alt }}" loading="lazy" class="block h-[30px] w-auto max-w-[28%] min-w-0 object-contain opacity-70 grayscale lg:max-w-[11%]">
+      {% endfor %}
+    </div>
+    <div class="flex flex-wrap items-center justify-between gap-3.5 rounded-2xl border border-line-soft bg-white px-[26px] py-[22px]">
+      <strong class="font-display text-base font-semibold text-ink">{{ t.grupo }}</strong>
+      <div class="flex flex-wrap gap-2.5">
+        {% for g in grupo %}<span class="rounded-[10px] border border-line px-3.5 py-[9px] text-[13px] font-bold text-ink-soft">{{ g }}</span>{% endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+{# ============ Para organizadores ============ #}
+<section id="organizadores" class="bg-org text-ink">
+  <div class="mx-auto flex max-w-[900px] flex-col items-center gap-[18px] px-6 py-14 text-center lg:py-24">
+    <span class="eyebrow">{{ icono('maletin', 16) }}{{ t.org_eyebrow }}</span>
+    <h2 class="font-display text-[28px] leading-[1.18] font-bold lg:text-[40px]">{{ t.org_h2 }} <span class="text-gci-700">{{ t.org_h2_marca }}</span>{{ t.org_h2_fin }}</h2>
+    <p class="max-w-[640px] text-[17px] text-ink-soft">{{ t.org_p }}</p>
+    <div class="my-2 grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-x-8 gap-y-3 text-left">
+      {% for punto in t.org_puntos %}<span class="flex items-center gap-2 text-[15px]">{{ icono('ok', 18, 'text-gci-700') }}{{ punto }}</span>{% endfor %}
+    </div>
+    <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3.5">
+      <a href="#cotizar" class="btn">{{ t.org_cta }}</a>
+      <a href="{{ t.url_servicios }}" class="link-arrow">{{ t.org_link2 }}{{ icono('flecha', 16) }}</a>
+    </div>
+  </div>
+</section>
+
+{# ============ Contacto ============ #}
+{% include 'partials/contacto.html' %}
+
+{% endblock %}

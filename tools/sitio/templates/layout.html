@@ -1,0 +1,113 @@
+{% from 'partials/iconos.html' import icono %}
+<!DOCTYPE html>
+<html lang="{{ t.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ t.titulo }}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app.css">
+<script defer src="js/app.js"></script>
+<script defer src="js/alpine.min.js"></script>
+</head>
+<body>
+
+{# Franja superior: contacto, «¿Organizas un evento?» e idioma #}
+<div class="bg-gci-night text-xs text-white">
+  <div class="mx-auto flex max-w-[1200px] flex-wrap items-center justify-between gap-4 px-6 py-2">
+    <span class="flex items-center gap-[18px]">
+      <a href="{{ t.tel_href }}" class="flex items-center gap-1.5">{{ icono('tel', 13, 'text-gci-mint') }}{{ t.tel }}</a>
+      <a href="{{ t.wa_href }}" class="flex items-center gap-1.5">{{ icono('whatsapp', 13, 'text-gci-mint') }}{{ t.wa }}</a>
+    </span>
+    <span class="flex items-center gap-[18px]">
+      <a href="{{ t.url_tecnologia }}" class="flex items-center gap-1.5 font-semibold underline underline-offset-2">{{ icono('maletin', 13, 'text-gci-mint') }}{{ t.org_link }}</a>
+      {% include 'partials/idiomas.html' %}
+    </span>
+  </div>
+</div>
+
+{# Encabezado #}
+<header class="sticky top-0 z-20 border-b border-line bg-white" x-data="{ abierto: false }" @keydown.escape.window="abierto = false">
+  <div class="mx-auto flex max-w-[1200px] items-center justify-between gap-5 px-6 py-3.5">
+    <a href="{{ inicio }}#inicio" aria-label="{{ t.inicio_aria }}" class="flex shrink-0 items-center gap-3">
+      <img src="img/195051bac01cb7d8f16f5f33df9aa1ed.png" alt="GCI" class="block h-[46px] w-auto">
+    </a>
+    <nav class="hidden items-center gap-5 whitespace-nowrap font-display text-sm font-medium text-ink lg:flex xl:gap-7" aria-label="{{ t.nav_aria }}">
+      {% set movil = false %}{% include 'partials/nav.html' %}
+    </nav>
+    <div class="flex items-center gap-[18px]">
+      <a href="{{ inicio }}#inicio" class="btn btn-sm">{{ t.reservar }}</a>
+      <button type="button" class="flex size-11 items-center justify-center rounded-[10px] border border-line bg-white text-ink lg:hidden"
+              :aria-expanded="abierto" aria-controls="menu-movil" aria-label="{{ t.menu }}" @click="abierto = !abierto">
+        <span x-show="!abierto">{{ icono('menu', 22) }}</span>
+        <span x-show="abierto" x-cloak>{{ icono('x', 22) }}</span>
+      </button>
+    </div>
+  </div>
+  {# Menú móvil #}
+  <div id="menu-movil" x-show="abierto" x-cloak @click="$event.target.closest('a') && (abierto = false)"
+       class="flex flex-col border-t border-line bg-white px-6 pt-1 pb-5 lg:hidden">
+    <nav class="flex flex-col text-[17px] font-semibold text-ink [&>a]:border-b [&>a]:border-line [&>a]:py-3.5" aria-label="{{ t.nav_movil_aria }}">
+      {% set movil = true %}{% include 'partials/nav.html' %}
+    </nav>
+    <a href="{{ t.url_tecnologia }}" class="py-3.5 font-display font-semibold text-ink underline">{{ t.org_link }}</a>
+  </div>
+</header>
+
+<main{% block main_attrs %}{% endblock %}>
+{% block contenido %}{% endblock %}
+</main>
+
+{# Pie #}
+<footer class="bg-gci-night pb-[72px] text-field lg:pb-0">
+  <div class="mx-auto flex max-w-[1200px] flex-col gap-9 px-6 pt-14 pb-7">
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))] gap-8 text-sm">
+      <div class="flex flex-col gap-3">
+        <img src="img/3faac63051dda5e754458defc0776256.png" alt="GCI" class="block h-10 w-auto self-start">
+        <p class="leading-relaxed">{{ t.pie_texto }}</p>
+      </div>
+      <div class="flex flex-col gap-2.5">
+        <strong class="font-display font-semibold text-white">{{ t.pie_reserva }}</strong>
+        <a href="{{ inicio }}#inicio" class="hover:text-white">{{ t.nav_eventos }}</a>
+        <a href="{{ inicio }}#hoteles" class="hover:text-white">{{ t.nav_hoteles }}</a>
+        <a href="{{ inicio }}#como-reservar" class="hover:text-white">{{ t.nav_como }}</a>
+        <a href="{{ inicio }}#garantia" class="hover:text-white">{{ t.pie_garantia }}</a>
+      </div>
+      <div class="flex flex-col gap-2.5">
+        <strong class="font-display font-semibold text-white">{{ t.pie_gci }}</strong>
+        <a href="{{ t.url_nosotros }}" class="hover:text-white">{{ t.nav_nosotros }}</a>
+        <a href="{{ t.url_servicios }}" class="hover:text-white">{{ t.pie_organizadores }}</a>
+        <a href="{{ t.url_tecnologia }}" class="hover:text-white">{{ t.pie_reservaciones }}</a>
+        <a href="{{ t.url_legal }}#faq" class="hover:text-white">{{ t.pie_faq }}</a>
+      </div>
+      <div class="flex flex-col gap-2.5">
+        <strong class="font-display font-semibold text-white">{{ t.pie_contacto }}</strong>
+        <a href="{{ t.tel_href }}" class="hover:text-white">{{ t.tel }}</a>
+        <a href="{{ t.wa_href }}" class="hover:text-white">{{ t.wa }}</a>
+        <a href="mailto:reservaciones@gci-mexico.com" class="hover:text-white">reservaciones@gci-mexico.com</a>
+        <a href="{{ t.oficina_href }}" class="hover:text-white">{{ t.pie_oficina }}</a>
+      </div>
+    </div>
+    <div class="flex flex-wrap justify-between gap-3.5 border-t border-white/15 pt-5 text-[13px]">
+      <span>{{ t.derechos }}</span>
+      <span class="flex flex-wrap items-center gap-5">
+        <a href="{{ t.url_legal }}#aviso" class="hover:text-white">{{ t.aviso }}</a>
+        <a href="{{ t.url_legal }}#terminos" class="hover:text-white">{{ t.terminos }}</a>
+        {% include 'partials/idiomas.html' %}
+      </span>
+    </div>
+  </div>
+</footer>
+
+{% block barra_movil %}
+{# Botón fijo en móvil; se oculta mientras se ve el buscador del inicio #}
+<a href="{{ inicio }}#inicio" x-data="barraMovil" :class="oculto && 'translate-y-[120%] opacity-0 pointer-events-none'"
+   class="fixed inset-x-4 bottom-3.5 z-30 flex items-center justify-center gap-2 rounded-full bg-gci-700 p-[15px] font-display text-base font-semibold text-white shadow-float transition duration-200 lg:hidden">
+  {{ icono('edificio', 18) }}{{ t.reservar_hotel }}
+</a>
+{% endblock %}
+</body>
+</html>

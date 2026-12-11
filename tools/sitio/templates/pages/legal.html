@@ -1,0 +1,169 @@
+{% extends 'layout_sub.html' %}
+{% block contenido %}
+<section class="leg-bg text-white">
+  <div class="max-w-[1240px] my-0 mx-auto py-24 px-6 flex flex-col gap-5 max-[760px]:py-14! max-[760px]:px-5!">
+    <p class="eyebrow m-0 text-white"><span class="h-[3px] w-7 bg-white"></span>{{ t.leg_informacion_legal }}</p>
+    <h1 class="m-0 max-w-[900px] font-display text-4xl leading-[1.08] font-bold tracking-[-1px] lg:text-[54px]">{{ t.leg_informacion_protegida }}</h1>
+    <p class="m-0 max-w-[640px] text-lg leading-relaxed text-canvas">{{ t.leg_aviso_privacidad_terminos_uso }}</p>
+  </div>
+</section>
+<div class="max-w-[1240px] my-0 mx-auto pt-18 px-6 pb-8 flex flex-wrap gap-y-10 gap-x-16 max-[760px]:py-14! max-[760px]:px-5!">
+  <aside class="leg-side flex-[0_1_300px] sticky top-27.5 self-start bg-gci-950 rounded-2xl py-3 px-7">
+    <a class="block py-5 px-0 text-white text-base font-semibold" href="#aviso">{{ t.leg_aviso_privacidad }}</a>
+    <a class="block py-5 px-0 text-white text-base font-semibold border-t border-t-white/45" href="#terminos">{{ t.leg_terminos_condiciones_uso }}</a>
+    <a class="block py-5 px-0 text-white text-base font-semibold border-t border-t-white/45" href="#faq">{{ t.leg_preguntas_frecuentes }}</a>
+    <a class="block py-5 px-0 text-white text-base font-semibold border-t border-t-white/45" href="#contacto-legal">{{ t.leg_contacto }}</a>
+  </aside>
+  <div class="flex-[1_1_560px] min-w-0">
+    <section class="pt-2 px-0 pb-14 border-b border-b-line mb-14" id="aviso">
+      <div class="flex flex-col gap-4">{% include 'partials/leg_aviso_privacidad_aviso_privacidad_' ~ t.lang ~ '.html' %}</div>
+    </section>
+    <section class="pt-2 px-0 pb-14 border-b border-b-line mb-14" id="terminos">
+      <div class="flex flex-col gap-4">
+        <p class="eyebrow m-0"><span class="h-[3px] w-7 bg-gci-500"></span>{{ t.leg_terminos_condiciones }}</p>
+        <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.leg_terminos_condiciones_uso }}</h2>
+        <h3 class="mt-4 mx-0 mb-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.leg_1_generales }}</h3>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_1_1_presente_convenio }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_1_2_gci_reserva }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_1_3_usar_servicio }}</p>
+        <h3 class="mt-4 mx-0 mb-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.leg_2_uso_contenidos }}</h3>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_2_1_reconoces_sitio }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_2_2_no_podras }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_2_3_salvo_expresamente }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_2_4_toda_informacion }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_2_5_aceptas_comentarios }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_2_6_aceptas_gci }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_2_7_aceptas_gci }}</p>
+        <h3 class="mt-4 mx-0 mb-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.leg_3_limitacion_uso_personal }}</h3>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_este_sitio_web_uso }}</p>
+        <h3 class="mt-4 mx-0 mb-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.leg_4_reglas_conducta }}</h3>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_no_deberas_publicar_sitio }}</p>
+        <h3 class="mt-4 mx-0 mb-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.leg_5_derechos_autor_marcas }}</h3>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_contenido_sitio_www_gci }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_marcas_logotipos_aparecen_este }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_uso_no_autorizado_contenidos }}</p>
+        <h3 class="mt-4 mx-0 mb-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.leg_6_limitacion_responsabilidad }}</h3>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_gci_no_garantiza_exactitud }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_ningun_caso_gci_sera }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_caso_gci_algun_proveedor }}</p>
+        <h3 class="mt-4 mx-0 mb-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.leg_7_limitacion_uso_ilicito }}</h3>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_como_condicion_usar_este }}</p>
+        <h3 class="mt-4 mx-0 mb-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.leg_8_vinculos_otros_sitios }}</h3>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_este_sitio_web_puede }}</p>
+        <h3 class="mt-4 mx-0 mb-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.leg_9_modificacion_este_convenio }}</h3>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_gci_podra_modificar_cualquier }}</p>
+        <h3 class="mt-4 mx-0 mb-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.leg_10_uso_sitio }}</h3>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_solo_podras_usar_este }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_queda_estrictamente_prohibido_uso }}</p>
+        <h3 class="mt-4 mx-0 mb-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.leg_11_disposiciones_generales }}</h3>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_11_1_este_convenio }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_11_2_este_convenio }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_11_3_si_existe }}</p>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_11_4_clausulas_2 }}</p>
+      </div>
+    </section>
+    <section class="pt-2 px-0 pb-14 border-b border-b-line mb-14" id="faq">
+      <div class="flex flex-col gap-4">
+        <p class="eyebrow m-0"><span class="h-[3px] w-7 bg-gci-500"></span>{{ t.leg_preguntas_frecuentes_2 }}</p>
+        <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.leg_preguntas_frecuentes }}</h2>
+        <h3 class="mt-6 mx-0 mb-1 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.leg_sobre_reservacion_linea }}</h3>
+        <div class="flex flex-col">
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_como_hago_mi_reservacion }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_muy_simple_solo_cuatro }}</p>
+            <ol class="mt-3 mx-0 mb-0 pl-5.5 flex flex-col gap-2 text-base leading-[1.7] text-ink-soft">
+              <li>{{ t.leg_sitio_evento_vas_asistir }}</li>
+              <li>{{ t.leg_selecciona_fecha_llegada_salida }}</li>
+              <li>{{ t.leg_compara_tarifas_cada_hotel }}</li>
+              <li>{{ t.leg_completa_informacion_solicitada_registro }}</li>
+            </ol>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_todo_recibiras_correo_electronico }}</p>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_si_prefieres_puedes_reservar }}</p>
+          </details>
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_tarifa_me_ofrecen_mas }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_gracias_volumen_compra_anual }}</p>
+          </details>
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_seguro_dar_mis_datos }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_absolutamente_gci_hemos_invertido }} <a class="font-bold underline text-gci-950" href="#aviso">{{ t.leg_aviso_privacidad }}</a>.</p>
+          </details>
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_sistema_no_acepta_mi }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_existen_varias_posibilidades_estas }}</p>
+            <ul class="mt-3 mx-0 mb-0 pl-5.5 flex flex-col gap-2 text-base leading-[1.7] text-ink-soft">
+              <li><strong>{{ t.leg_sistema_no_acepta_tipo }}</strong> {{ t.leg_garantizar_reservacion_aceptamos_visa }}</li>
+              <li><strong>{{ t.leg_tarjeta_esta_vencida }}</strong> {{ t.leg_verifica_tarjeta_siga_vigente }}</li>
+              <li><strong>{{ t.leg_tarjeta_correcta_pero_sistema }}</strong> {{ t.leg_escribe_unicamente_numero_sin }}</li>
+              <li><strong>{{ t.leg_hay_error_informatico }}</strong> {{ t.leg_comunicate_nuestros_asesores_recibir }}</li>
+            </ul>
+          </details>
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_hotel_sede }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_hoteles_sede_normalmente_elige }}</p>
+          </details>
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_significa_icono_bono_extra }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_propiedades_icono_bono_extra }}</p>
+          </details>
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_como_elijo_hotel_adecuado }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_hay_muchos_factores_considerar }}</p>
+          </details>
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_cuando_recibo_mi_confirmacion }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_completar_datos_reservacion_aparecera }}</p>
+          </details>
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_garantia_mejor_tarifa }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_nuestro_volumen_compra_nuestros }}</p>
+          </details>
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_como_busco_hotel_ciertas }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_puedes_usar_busqueda_especifica }}</p>
+          </details>
+        </div>
+        <h3 class="mt-6 mx-0 mb-1 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.leg_tramite_reservacion }}</h3>
+        <div class="flex flex-col">
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_me_piden_tarjeta_credito }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_tramitar_reservacion_solicita_tarjeta }} <a class="font-bold underline text-gci-950" href="#aviso">{{ t.leg_aviso_privacidad }}</a>.</p>
+          </details>
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_hora_puedo_registrarme_hotel }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_horario_entrada_varia_segun }}</p>
+          </details>
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_como_hago_cambios_cancelaciones }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_puedes_hacerlos_telefono_correo }}</p>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_si_politica_72_horas }}</p>
+          </details>
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_me_cobraran_si_cancelo }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_si_cancelas_tiempo_forma }}</p>
+          </details>
+          <details class="border-t border-t-line py-5 px-0">
+            <summary class="cursor-pointer text-lg font-semibold text-ink font-display">{{ t.leg_pasa_si_llego_tarde }}</summary>
+            <p class="mt-3 mx-0 mb-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_hacer_reservacion_indica_horario }}</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="pt-2 px-0 pb-14 border-b border-b-line mb-14" id="contacto-legal">
+      <div class="flex flex-col gap-4">
+        <p class="eyebrow m-0"><span class="h-[3px] w-7 bg-gci-500"></span>{{ t.leg_contacto_2 }}</p>
+        <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.leg_contacto }}</h2>
+        <p class="m-0 text-base leading-[1.75] text-ink-soft">{{ t.leg_dudas_sobre_datos_personales }} <a class="font-bold underline text-gci-950" href="mailto:datospersonales@gci-mexico.com">datospersonales@gci-mexico.com</a> {{ t.leg_llama_81_8369_6821 }}</p>
+        <div class="flex flex-col border-t border-t-line text-[15px] text-ink-soft">
+          <div class="flex flex-wrap justify-between gap-y-1 gap-x-4 py-3 px-0 border-b border-b-line"><span>{{ t.leg_direccion }}</span><span class="font-bold">Av. Fundidora #501, Of. 70, Col. Obrera, C.P. 64010</span></div>
+          <div class="flex flex-wrap justify-between gap-y-1 gap-x-4 py-3 px-0 border-b border-b-line"><span>{{ t.leg_ciudad }}</span><span class="font-bold">Monterrey, N.L.</span></div>
+          <div class="flex flex-wrap justify-between gap-y-1 gap-x-4 py-3 px-0 border-b border-b-line"><span>{{ t.leg_linea_oficina }}</span><a class="text-gci-950 font-bold" href="tel:+528183696821">(81) 8369-6821</a></div>
+          <div class="flex flex-wrap justify-between gap-y-1 gap-x-4 py-3 px-0 border-b border-b-line"><span>{{ t.leg_daniel_vazquez_reservaciones }}</span><a class="text-gci-950 font-bold" href="mailto:reservaciones@gci-mexico.com">reservaciones@gci-mexico.com · 81-2010-6299</a></div>
+          <div class="flex flex-wrap justify-between gap-y-1 gap-x-4 py-3 px-0 border-b border-b-line"><span>{{ t.leg_omar_cardenas_administracion }}</span><a class="text-gci-950 font-bold" href="mailto:ocardenas@gci-mexico.com">ocardenas@gci-mexico.com · 81-1078-4796</a></div>
+        </div>
+        <div class="flex flex-wrap gap-3.5"><a class="btn" href="tel:+528183696821">(81) 8369-6821</a><a class="btn" href="{{ t.url_inicio }}#contacto">{{ t.leg_ir_contacto }}</a></div>
+      </div>
+    </section>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,50 @@
+{# Sección de contacto: la usan Inicio y Nosotros. Textos con_* y c_* en textos.COMUN. #}
+{% from 'partials/iconos.html' import icono %}
+{% from 'partials/macros.html' import aviso_enviado %}
+<section id="contacto" class="bg-subtle font-sans text-ink-soft">
+  <div class="mx-auto grid max-w-[1200px] grid-cols-[repeat(auto-fit,minmax(min(380px,100%),1fr))] items-start gap-12 px-6 py-14 lg:py-[88px]">
+    <div class="flex flex-col gap-[18px]">
+      <h2 class="h2">{{ t.con_h2 }} <span class="text-gci-950">{{ t.con_h2_marca }}</span></h2>
+      <p class="text-base leading-relaxed">{{ t.con_p }}</p>
+      <div class="grid gap-3">
+        <a href="{{ t.wa_href }}" class="flex items-center gap-3.5 rounded-[14px] border border-gci-950 bg-gci-700 px-[18px] py-4 text-white hover:bg-gci-800">
+          <span class="flex size-[42px] items-center justify-center rounded-full bg-white/15">{{ icono('whatsapp', 20) }}</span>
+          <span class="flex flex-col"><strong class="font-display text-base font-semibold">{{ t.con_wa }}</strong><span class="text-[13px] opacity-85">{{ t.con_wa_sub }}</span></span>
+        </a>
+        <a href="{{ t.tel_href }}" class="flex items-center gap-3.5 rounded-[14px] border border-line bg-white px-[18px] py-4 text-ink hover:border-field">
+          <span class="flex size-[42px] items-center justify-center rounded-full bg-gci-mint/18 text-gci-950">{{ icono('tel', 20) }}</span>
+          <span class="flex flex-col"><strong class="font-display text-base font-semibold">{{ t.tel }}</strong><span class="text-[13px] opacity-85">{{ t.con_tel_sub }}</span></span>
+        </a>
+        <a href="{{ t.oficina_href }}" class="flex items-center gap-3.5 rounded-[14px] border border-line bg-white px-[18px] py-4 text-ink hover:border-field">
+          <span class="flex size-[42px] shrink-0 items-center justify-center rounded-full bg-gci-mint/18 text-gci-950">{{ icono('pin', 20) }}</span>
+          <span class="flex flex-col"><strong class="font-display text-base font-semibold">{{ t.con_oficina }}</strong><span class="text-[13px] opacity-85">{{ t.con_oficina_sub }}</span></span>
+        </a>
+      </div>
+      <div class="grid gap-3 pt-1.5">
+        {% for nombre, correo in t.con_personas %}
+        <div class="flex flex-col gap-0.5 text-sm"><strong class="font-display font-semibold text-ink">{{ nombre }}</strong><a href="mailto:{{ correo }}" class="font-bold text-gci-950 underline">{{ correo }}</a></div>
+        {% endfor %}
+      </div>
+    </div>
+
+    <form x-data="{ tipo: 'ev', enviado: false }" @submit.prevent="enviado = true" class="flex flex-col gap-3.5 rounded-[18px] bg-white p-7 shadow-panel">
+      <template x-if="!enviado">
+        <div class="flex flex-col gap-3.5">
+          <div role="tablist" class="flex flex-wrap gap-2">
+            <button type="button" role="tab" class="pill" :aria-selected="tipo === 'ev'" @click="tipo = 'ev'">{{ t.c_asistente }}</button>
+            <button type="button" role="tab" class="pill" :aria-selected="tipo === 'org'" @click="tipo = 'org'">{{ t.c_organizador }}</button>
+          </div>
+          <div class="grid grid-cols-[repeat(auto-fit,minmax(min(200px,100%),1fr))] gap-3">
+            <label class="label"><span>{{ t.c_nombre }}</span><input class="field" type="text" placeholder="{{ t.c_nombre_ph }}"></label>
+            <label class="label"><span>{{ t.c_tel }}</span><input class="field" type="tel" placeholder="{{ t.c_tel_ph }}"></label>
+          </div>
+          <label class="label"><span>{{ t.c_correo }}</span><input class="field" type="email" placeholder="{{ t.c_correo_ph }}"></label>
+          <label class="label"><span>{{ t.c_evento }}</span><input class="field" type="text" :placeholder="tipo === 'ev' ? '{{ t.c_evento_ph_asis }}' : '{{ t.c_evento_ph_org }}'" placeholder="{{ t.c_evento_ph_asis }}"></label>
+          <label class="label"><span>{{ t.c_mensaje }}</span><textarea class="field" rows="4" placeholder="{{ t.c_mensaje_ph }}"></textarea></label>
+          <button type="submit" class="btn py-3.5">{{ t.c_enviar }}</button>
+        </div>
+      </template>
+      <template x-if="enviado">{{ aviso_enviado(t.c_ok, t.c_ok_sub) }}</template>
+    </form>
+  </div>
+</section>

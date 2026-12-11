@@ -1,0 +1,120 @@
+{% extends 'layout_sub.html' %}
+{% block contenido %}
+<section class="nos-hero text-white">
+  <div class="max-w-[1240px] my-0 mx-auto py-24 px-6 flex flex-col gap-5 max-[760px]:py-14! max-[760px]:px-5!">
+    <p class="eyebrow m-0 text-white"><span class="h-[3px] w-7 bg-white"></span>{{ t.nos_nosotros }}</p>
+    <h1 class="m-0 max-w-[860px] font-display text-4xl leading-[1.08] font-bold tracking-[-1px] lg:text-[54px]">{{ t.nos_mas_tres_decadas }}<br><span class="text-gci-mint">{{ t.nos_hospedaje_eventos }}</span></h1>
+    <p class="m-0 max-w-[640px] text-lg leading-relaxed text-canvas">{{ t.nos_nuestra_historia_proposito_mision }}</p>
+    <div class="flex flex-wrap gap-2.5 pt-1"><span class="border border-white/35 bg-white/10 backdrop-blur-[6px] py-[9px] px-4 rounded-full font-display text-sm font-medium">{{ t.nos_desde_1992 }}</span><span class="border border-white/35 bg-white/10 backdrop-blur-[6px] py-[9px] px-4 rounded-full font-display text-sm font-medium">{{ t.nos_monterrey_cdmx_guadalajara }}</span><span class="border border-white/35 bg-white/10 backdrop-blur-[6px] py-[9px] px-4 rounded-full font-display text-sm font-medium">{{ t.nos_6_000_colaboradores_grupo }}</span></div>
+  </div>
+</section>
+<section class="relative overflow-hidden bg-white text-ink-soft">
+  <img class="absolute inset-0 w-full h-full object-cover object-[center_30%] block" src="img/211c44f570bf725db6123681ca766887.jpg" alt="" aria-hidden="true">
+  <div class="absolute inset-0 bg-white/80" aria-hidden="true"></div>
+  <div class="relative max-w-[1240px] my-0 mx-auto py-24 px-6 flex flex-col gap-10 max-[760px]:py-14! max-[760px]:px-5!">
+    <div class="flex flex-col gap-3 items-center text-center">
+      <p class="eyebrow m-0"><span class="h-[3px] w-7 bg-gci-500"></span>{{ t.nos_gci_3_puntos }}</p>
+      <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.nos_conocenos }}</h2>
+    </div>
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(min(300px,100%),1fr))] gap-7">
+      <div class="bg-white text-ink-soft flex flex-col gap-3.5 p-9 rounded-2xl shadow-card border-t-[6px] border-t-gci-500 max-[760px]:p-6!"><span class="font-display text-[56px] font-bold leading-none text-gci-500 max-[760px]:text-[40px]!">01</span><span class="text-[28px] font-semibold leading-[1.1] font-display">{{ t.nos_hacemos }}<span class="text-gci-500">.</span></span><span class="text-[17px] leading-[1.5] font-semibold">{{ t.nos_aliado_industria_hotelera }}</span><span class="h-[1px] bg-gci-50"></span><span class="text-[17px] leading-[1.6] font-medium text-ink-soft">{{ t.nos_gestionamos_reservaciones_hotel_eventos }}</span></div>
+      <div class="bg-white text-ink-soft flex flex-col gap-3.5 p-9 rounded-2xl shadow-card border-t-[6px] border-t-gci-500 max-[760px]:p-6!"><span class="font-display text-[56px] font-bold leading-none text-gci-500 max-[760px]:text-[40px]!">02</span><span class="text-[28px] font-semibold leading-[1.1] font-display">{{ t.nos_como_hacemos }}<span class="text-gci-500">.</span></span><span class="text-[17px] leading-[1.5] font-semibold">{{ t.nos_sistema_propio_mejora_continua }}</span><span class="h-[1px] bg-gci-50"></span><span class="text-[17px] leading-[1.6] font-medium text-ink-soft">{{ t.nos_largo_anos_creamos_sistema }}</span></div>
+      <div class="bg-white text-ink-soft flex flex-col gap-3.5 p-9 rounded-2xl shadow-card border-t-[6px] border-t-gci-500 max-[760px]:p-6!"><span class="font-display text-[56px] font-bold leading-none text-gci-500 max-[760px]:text-[40px]!">03</span><span class="text-[28px] font-semibold leading-[1.1] font-display">{{ t.nos_confiar }}<span class="text-gci-500">.</span></span><span class="text-[17px] leading-[1.5] font-semibold">{{ t.nos_mas_tres_decadas_experiencia }}</span><span class="h-[1px] bg-gci-50"></span>
+        <span class="flex flex-col gap-1.5 text-base leading-[1.45] font-medium text-ink-soft"><span>{{ t.nos_fuerza_experiencia_negociando_industria }}</span><span>{{ t.nos_mas_tres_decadas_experiencia_2 }}</span><span>{{ t.nos_amplia_red_industria_reuniones }}</span><span>{{ t.nos_nuestra_pasion_excelencia }}</span></span>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="h-1.5 bg-gci-500" aria-hidden="true"></div>
+<section class="bg-white text-ink" id="antecedentes">
+  <div class="max-w-[1240px] my-0 mx-auto py-24 px-6 flex flex-col gap-12 max-[760px]:py-14! max-[760px]:px-5!">
+    <div class="flex flex-col gap-4">
+      <p class="eyebrow m-0"><span class="w-7 h-[3px] bg-gci-500"></span>{{ t.nos_nuestra_experiencia }}</p>
+      <h2 class="m-0 text-ink max-w-[900px] font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.nos_mas_mil_eventos_distintas }}<span class="text-ink-soft">.</span></h2>
+      <p class="m-0 text-[17px] leading-[1.6] text-ink-soft max-w-[760px]">{{ t.nos_nuestra_mejor_recomendacion_son }}</p>
+    </div>
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] gap-10">
+      <img class="block h-[300px] w-full rounded-2xl object-cover min-[720px]:h-full" src="img/531aee5d312fd0ff16e7ac5f1b1b151f.jpg" alt="{{ t.nos_pasillos_llenos_visitantes_ahr }}">
+      <div class="flex flex-col gap-4">
+        <p class="m-0 text-[13px] font-semibold text-ink font-display">{{ t.nos_caso_destacado_29_anos }}</p>
+        <img class="h-18 w-auto max-w-full object-contain self-start block" src="img/3d90ab55fd1e1409c0aa8fcf2b11b2d1.png" alt="{{ t.nos_logo_ahr_expo_mexico }}">
+        <h3 class="m-0 font-display text-2xl leading-[1.2] font-semibold text-ink lg:text-[28px]">{{ t.nos_ahr_titulo }}</h3>
+        <p class="m-0 text-base leading-[1.6] text-ink-soft">{{ t.nos_ahr_texto }}</p>
+        <div class="flex flex-wrap gap-x-10 gap-y-5 items-end">
+          <div>
+            <div class="font-display text-4xl leading-none font-bold text-gci-950 lg:text-[44px]">29</div>
+            <div class="mt-1.5 text-sm text-ink-soft">{{ t.nos_anos_ahr }}</div>
+          </div>
+          <div>
+            <div class="font-display text-4xl leading-none font-bold text-gci-950 lg:text-[44px]">14,120</div>
+            <div class="mt-1.5 text-sm text-ink-soft">{{ t.nos_asistentes_2026 }}</div>
+          </div>
+          <div>
+            <div class="font-display text-4xl leading-none font-bold text-gci-950 lg:text-[44px]">447</div>
+            <div class="mt-1.5 text-sm text-ink-soft">{{ t.nos_expositores_2026 }}</div>
+          </div>
+        </div>
+        <p class="m-0 py-3.5 px-4 bg-subtle rounded-[10px] text-sm font-semibold text-ink">{{ t.nos_proxima_edicion_cdmx_centro }}</p><a class="btn self-start" href="{{ t.url_reservar }}">{{ t.nos_reserva_hotel_ahr_2027 }}</a></div>
+    </div>
+    <p class="m-0 text-base leading-[1.7] text-ink-soft text-center"><strong class="text-ink-soft">{{ t.nos_largo_anos_tambien_hemos }}</strong> {{ t.nos_expo_manufactura_expo_carnes }}</p>
+    <div class="border-t border-t-line pt-9 flex flex-col gap-4.5">
+      <h3 class="m-0 text-lg font-semibold text-ink text-center max-[760px]:text-xl! font-display">{{ t.nos_cientos_mas_todas_industrias }}</h3>
+      <div class="flex flex-wrap justify-center gap-2.5"><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">Expo Empaque Norte</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">Fundiexpo</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">Mexigrafika</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">ExpoProducción</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">{{ t.nos_simposio_manufactura_autopartes }}</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">Mexico WindPower</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">Energy Mexico</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">Constructo</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">Expo CIHAC</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">World of Concrete México</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">Ferreshow</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">Expo Abarrotes, Panificación, Limpieza y Proveedores del Restaurante</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">Expo Nacional Ferretera</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">Expo Tu Casa</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">Abastur</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">Congreso Internacional Aneberries</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">{{ t.nos_asociacion_mexicana_ortodoncia }}</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">{{ t.nos_feria_internacional_libro_monterrey }}</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">{{ t.nos_congreso_seguridad_industrial }}</span><span class="border border-line rounded-2xl py-1.5 px-3.5 text-[13px] text-ink-soft bg-white">Franquicia-T</span></div>
+    </div>
+    <div class="bg-subtle rounded-2xl py-5.5 px-6.5 flex flex-wrap justify-between items-center gap-3.5" id="hermanas"><strong class="text-base font-semibold text-ink font-display">{{ t.nos_parte_grupo_6_000 }}</strong>
+      <div class="flex flex-wrap gap-2.5"><a class="border border-line rounded-[10px] py-[9px] px-3.5 text-[13px] font-bold text-gci-950 bg-white" href="https://mdybpo.com">MDY BPO &amp; Contact Center</a><a class="border border-line rounded-[10px] py-[9px] px-3.5 text-[13px] font-bold text-gci-950 bg-white" href="https://ahrexpomexico.com">Exposiciones Industriales de México</a><span class="border border-line rounded-[10px] py-[9px] px-3.5 text-[13px] font-bold text-ink bg-white">Destinos de México</span></div>
+    </div>
+  </div>
+</section>
+<div class="h-1.5 bg-gci-500" aria-hidden="true"></div>
+<section class="max-w-[1240px] my-0 mx-auto pt-24 px-6 pb-12 max-[760px]:py-14! max-[760px]:px-5!" id="nosotros">
+  <div class="grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] gap-14 items-start" id="historia">
+    <div class="flex flex-col gap-4.5">
+      <p class="eyebrow m-0"><span class="h-[3px] w-7 bg-gci-500"></span>{{ t.nos_nuestra_historia }}</p>
+      <h2 class="m-0 text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.nos_mas_34_anos_experiencia }}</h2>
+      <p class="m-0 text-[17px] leading-[1.7] text-ink-soft">{{ t.nos_gci_empresa_mexicana_mas }}</p>
+      <p class="m-0 text-[17px] leading-[1.7] text-ink-soft">{{ t.nos_formamos_parte_grupo_empresarial }}</p>
+    </div>
+    <div class="flex flex-col gap-3.5 self-start">
+      <div class="bg-gci-50 border border-line text-ink-soft rounded-2xl py-6 px-7 flex flex-col gap-2">
+        <div class="font-display text-[52px] font-bold leading-none text-gci-700 max-[760px]:text-[40px]!">1992</div>
+        <div class="text-[13px] font-semibold font-display">{{ t.nos_ano_fundacion }}</div>
+      </div>
+      <div class="bg-gci-50 border border-line text-ink-soft rounded-2xl py-6 px-7 flex flex-col gap-2.5" id="proposito">
+        <p class="m-0 text-[13px] font-semibold text-gci-700 font-display">{{ t.nos_nuestro_proposito }}</p>
+        <h3 class="m-0 text-xl leading-[1.2] font-semibold max-[760px]:text-xl! font-display">{{ t.nos_ser_gestor_hospedaje_mas }}<span class="text-gci-700">.</span></h3>
+        <p class="m-0 text-[15px] leading-[1.55] text-ink-soft">{{ t.nos_gestionar_manera_profesional_eficiente }}</p>
+      </div>
+      <div class="bg-gci-50 border border-line text-ink-soft rounded-2xl py-6 px-7 flex flex-col gap-2.5" id="mision">
+        <p class="m-0 text-[13px] font-semibold text-gci-700 font-display">{{ t.nos_nuestra_mision }}</p>
+        <h3 class="m-0 text-xl leading-[1.2] font-semibold max-[760px]:text-xl! font-display">{{ t.nos_sumar_valor_evento }}<span class="text-gci-700">.</span></h3>
+        <p class="m-0 text-[15px] leading-[1.55] text-ink-soft">{{ t.nos_ser_sede_reservaciones_especializada }}</p>
+      </div>
+    </div>
+  </div>
+  <div class="mt-18" id="valores">
+    <p class="eyebrow mt-0 mx-0 mb-3 justify-center"><span class="h-[3px] w-7 bg-gci-500"></span>{{ t.nos_nuestros_valores }}</p>
+    <h2 class="mt-0 mx-0 mb-10 text-center text-ink font-display text-[28px] leading-[1.15] font-bold tracking-[-0.5px] lg:text-[40px]">{{ t.nos_equipo_hecho_servir }}</h2>
+    <div class="grid grid-cols-[repeat(auto-fit,minmax(min(240px,100%),1fr))] gap-5">
+      <div class="border border-line rounded-2xl p-7 flex flex-col gap-2.5"><span class="font-display text-[22px] font-bold text-gci-950">01</span>
+        <h3 class="m-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.nos_compromiso_servicio }}</h3>
+        <p class="m-0 text-[15px] leading-[1.6] text-ink-soft">{{ t.nos_superar_expectativas_quien_nos }}</p>
+      </div>
+      <div class="border border-line rounded-2xl p-7 flex flex-col gap-2.5"><span class="font-display text-[22px] font-bold text-gci-950">02</span>
+        <h3 class="m-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.nos_rapidez_eficiencia }}</h3>
+        <p class="m-0 text-[15px] leading-[1.6] text-ink-soft">{{ t.nos_hacerlo_bien_primera }}</p>
+      </div>
+      <div class="border border-line rounded-2xl p-7 flex flex-col gap-2.5"><span class="font-display text-[22px] font-bold text-gci-950">03</span>
+        <h3 class="m-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.nos_organizacion_flexible }}</h3>
+        <p class="m-0 text-[15px] leading-[1.6] text-ink-soft">{{ t.nos_soluciones_adaptan_cada_evento }}</p>
+      </div>
+      <div class="border border-line rounded-2xl p-7 flex flex-col gap-2.5"><span class="font-display text-[22px] font-bold text-gci-950">04</span>
+        <h3 class="m-0 text-lg font-semibold text-ink max-[760px]:text-xl! font-display">{{ t.nos_pasion_nuestro_equipo }}</h3>
+        <p class="m-0 text-[15px] leading-[1.6] text-ink-soft">{{ t.nos_desarrollamos_talento_le_damos }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="h-1.5 bg-gci-500" aria-hidden="true"></div>
+{% include 'partials/contacto.html' %}
+{% endblock %}

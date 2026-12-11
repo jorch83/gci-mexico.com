@@ -1,0 +1,35 @@
+{# Menú principal. Se usa dos veces en layout.html: escritorio (movil = false) y celular (movil = true). #}
+{% from 'partials/iconos.html' import icono %}
+{% set eventos = [(t.url_reservar, t.nav_ev_ahr, t.nav_ev_ahr_det), (t.url_rotaria, t.nav_ev_rot, t.nav_ev_rot_det)] %}
+{% if movil %}
+<div x-data="{ sub: false }" class="border-b border-line">
+  <button type="button" class="flex w-full items-center justify-between py-3.5 text-left font-semibold" :aria-expanded="sub" @click="sub = !sub">
+    {{ t.nav_eventos }}<span class="transition-transform" :class="sub && 'rotate-180'">{{ icono('abajo', 18) }}</span>
+  </button>
+  <div x-show="sub" x-cloak class="flex flex-col gap-1 pb-3 pl-3 text-[15px]">
+    {% for url, nombre, det in eventos %}
+    <a href="{{ url }}" class="flex flex-col py-2"><span>{{ nombre }}</span><span class="text-[13px] font-normal text-ink-muted">{{ det }}</span></a>
+    {% endfor %}
+    <a href="{{ inicio }}#inicio" class="py-2 text-gci-700 underline">{{ t.nav_ver_todos }}</a>
+  </div>
+</div>
+{% else %}
+<div class="relative" x-data="{ sub: false }" @keydown.escape="sub = false" @click.outside="sub = false">
+  <button type="button" class="flex items-center gap-1 hover:text-gci-700" aria-haspopup="true" :aria-expanded="sub" @click="sub = !sub">
+    {{ t.nav_eventos }}<span class="transition-transform" :class="sub && 'rotate-180'">{{ icono('abajo', 16) }}</span>
+  </button>
+  <div x-show="sub" x-cloak x-transition.opacity class="absolute top-full left-0 z-30 pt-3">
+    <div class="flex w-80 flex-col rounded-[14px] border border-line bg-white p-2 shadow-card">
+      {% for url, nombre, det in eventos %}
+      <a href="{{ url }}" class="flex flex-col rounded-[10px] px-3 py-2.5 hover:bg-gci-25"><span class="font-semibold text-ink">{{ nombre }}</span><span class="text-[13px] font-normal text-ink-muted">{{ det }}</span></a>
+      {% endfor %}
+      <a href="{{ inicio }}#inicio" class="mt-1 border-t border-line px-3 pt-3 pb-2 text-[13px] font-semibold text-gci-700 underline underline-offset-4">{{ t.nav_ver_todos }}</a>
+    </div>
+  </div>
+</div>
+{% endif %}
+<a href="{{ inicio }}#hoteles">{{ t.nav_hoteles }}</a>
+<a href="{{ inicio }}#como-reservar">{{ t.nav_como }}</a>
+<a href="{{ t.url_servicios }}">{{ t.nav_servicios }}</a>
+<a href="{{ t.url_nosotros }}">{{ t.nav_nosotros }}</a>
+<a href="{{ inicio }}#contacto">{{ t.nav_contacto }}</a>
